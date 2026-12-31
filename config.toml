@@ -4,16 +4,15 @@ base_url = "https://kirraobj.github.io"
 compile_sass = true
 # What language to use
 default_language = "zh-cn"
-generate_feed = true
+generate_feeds = true
 
 
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = false
 
 [markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = false
+# Built-in syntax highlighting ([markdown.highlighting]) is disabled by default;
+# code blocks are highlighted client-side via static/highlight.min.js.
 
 [extra]
 # show Chinese date format instead of normal date format
@@ -36,7 +35,7 @@ seje_menu_links = [
     {url = "$BASE_URL/atom.xml", name = "rss"},
 ]
 
-[languages.zh-cn.translations]
+[translations]
 title = "id :: k -> k"
 home = "主页"
 archives = "归档"

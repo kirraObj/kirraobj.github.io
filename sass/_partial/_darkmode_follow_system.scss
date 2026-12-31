@@ -1,3 +1,4 @@
-@media (prefers-color-scheme: dark) {
-    @import "dark";
+// Theme defaults to deep black; user can toggle light mode via [data-theme="light"] on <html>.
+:root {
+    color-scheme: dark;
 }

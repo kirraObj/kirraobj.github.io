@@ -1,0 +1,32 @@
+{% component format_chinese_date(year: integer, month: integer, day: integer) -%}
+{%- set lut1 = ["〇", "一", "二", "三", "四", "五", "六", "七", "八", "九"] -%}
+{%- set lut2 = [
+    '一',   '二',   '三',     '四',
+    '五',   '六',   '七',     '八',
+    '九',   '十',   '十一',   '十二',
+    '十三', '十四', '十五',   '十六',
+    '十七', '十八', '十九',   '二十',
+    '廿一', '廿二', '廿三',   '廿四',
+    '廿五', '廿六', '廿七',   '廿八',
+    '廿九', '三十', '三十一'] -%}
+{%- for c in year | str -%}{{ lut1[c | int] }}{%- endfor -%}年{{ lut2[month - 1] }}月{{ lut2[day - 1] }}日
+{%- endcomponent format_chinese_date %}
+
+{% component shikwasa(subtitle: string, author: string, image: string, media: string) %}
+<div class="podcast">
+    <script>
+        const player = new Shikwasa({
+            container: () => document.querySelector('.podcast'),
+            audio: {
+                title: '{{ subtitle }}',
+                artist: '{{ author }}',
+                cover: '{{ image }}',
+                src: '{{ media }}',
+            },
+            fixed: {
+                type: 'static',
+            },
+        });
+    </script>
+</div>
+{% endcomponent shikwasa %}

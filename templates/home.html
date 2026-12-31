@@ -1,30 +1,29 @@
 {% extends "base.html" %}
 
-{% import "macros.html" as macros %}
-
 {% block content %}
 <section class="posts">
     {% for post in paginator.pages %}
-    <article class="post">
-        <div class="post-title"><a href="{{ post.permalink }}" class="post-title-link">{{ post.title }}</a></div>
-        <div class="post-content">
-            {% if config.extra.seje_show_summary_only %}
-                {{ post.summary }}
-                <a href="{{ post.permalink }}" class="More">More</a>
-            {% else %}
-                {{ post.content | safe }}
-            {% endif %}
-        </div>
-        <div class="post-meta">
-            {% if config.extra.seje_chinese_date %}
-                {{ macros::format_chinese_date(year=post.year, month=post.month, day=post.day) }}
-            {% else %}
-                {{ post.date|date(format="%Y/%m/%d") }}
-            {% endif %}
-        </div>
+    <article class="post-entry">
+        <a href="{{ post.permalink }}" class="post-row">
+            <div class="post-row-main">
+                <span class="post-date">
+                {% if config.extra.seje_chinese_date %}
+                    {{ <format_chinese_date year={post.year} month={post.month} day={post.day} /> }}
+                {% else %}
+                    {{ post.date | date(format="%Y-%m-%d") }}
+                {% endif %}
+                </span>
+                <h2 class="post-title">{{ post.title }}</h2>
+                {% if config.extra.seje_show_summary_only %}
+                    {% if post.summary %}
+                    <p class="post-summary">{{ post.summary | striptags }}</p>
+                    {% endif %}
+                {% endif %}
+            </div>
+            <span class="post-arrow" aria-hidden="true">→</span>
+        </a>
     </article>
     {% endfor %}
-{# {{ paginator.next }} #}
 </section>
 {% include "paginator.html" %}
 {% endblock %}

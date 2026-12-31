@@ -1,17 +1,175 @@
-body {
-    background-color: #ffffff;
-    font-size: 16px;
-    line-height: 1.6em;
-    padding: 0 1em;
-    margin: 0 auto;
-    max-width: 750px;
-    word-break: break-word;
+// Editorial dark-first design system for "id :: k -> k"
+
+@font-face {
+    font-family: "SerifLatin";
+    src: local("IowanOldStyle-Roman"), local("Iowan Old Style Roman"), local("Iowan Old Style");
+    font-weight: 400;
+    font-style: normal;
+    size-adjust: 92%;
 }
 
-@media screen and (min-width: 750px) {
-    body {
-        margin-left: calc((100vw - 3em - 750px) / 2);
+@font-face {
+    font-family: "SerifLatin";
+    src: local("IowanOldStyle-Italic"), local("Iowan Old Style Italic");
+    font-weight: 400;
+    font-style: italic;
+    size-adjust: 92%;
+}
+
+@font-face {
+    font-family: "SerifLatin";
+    src: local("IowanOldStyle-Bold"), local("Iowan Old Style Bold");
+    font-weight: 600 700;
+    font-style: normal;
+    size-adjust: 92%;
+}
+
+// Default: deep ink-black palette with warm muted copper accent
+:root {
+    --bg: #0e0e0d;
+    --bg-elevated: #141412;
+    --surface: #181816;
+    --ink: #e6e3dc;
+    --ink-2: #9b978d;
+    --ink-3: #646159;
+    --rule: rgba(230, 227, 220, 0.08);
+    --rule-strong: rgba(230, 227, 220, 0.18);
+    --accent: #c99a6b;
+    --accent-soft: rgba(201, 154, 107, 0.14);
+    --code-bg: #151513;
+    --code-ink: #dbd7ce;
+
+    --font-serif: "SerifLatin", "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --font-mono: "SF Mono", "JetBrains Mono", "Source Code Pro", ui-monospace, Menlo, monospace;
+
+    --measure: 54rem;
+    --reading-size: 19px;
+    --leading: 1.84;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+}
+
+// Optional light mode (warm matte cotton paper)
+html[data-theme="light"] {
+    --bg: #f4f1ea;
+    --bg-elevated: #ece8de;
+    --surface: #e8e3d8;
+    --ink: #1a1917;
+    --ink-2: #57534c;
+    --ink-3: #858077;
+    --rule: rgba(26, 25, 23, 0.1);
+    --rule-strong: rgba(26, 25, 23, 0.22);
+    --accent: #9a6534;
+    --accent-soft: rgba(154, 101, 52, 0.1);
+    --code-bg: #eae5da;
+    --code-ink: #272522;
+    color-scheme: light;
+    -webkit-font-smoothing: auto;
+}
+
+@media (max-width: 640px) {
+    :root {
+        --reading-size: 16.5px;
+        --leading: 1.76;
     }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    background-color: var(--bg);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: var(--reading-size);
+    line-height: var(--leading);
+    font-kerning: normal;
+}
+
+// Subtle warm-copper reading progress line at the very top
+.reading-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background: linear-gradient(90deg, rgba(201, 154, 107, 0.45), var(--accent));
+    z-index: 200;
+    pointer-events: none;
+    transition: width 70ms linear;
+}
+
+.page {
+    max-width: calc(var(--measure) + 48px);
+    margin: 0 auto;
+    padding: 0 24px 80px;
+}
+
+// Dark syntax highlighting overrides (matches ink-black surface, overrides foundation.min.css)
+html:not([data-theme="light"]) {
+    .hljs {
+        background: var(--code-bg) !important;
+        color: var(--code-ink) !important;
+    }
+    .hljs-comment,
+    .hljs-quote {
+        color: #706c64 !important;
+    }
+    .hljs-keyword,
+    .hljs-selector-tag,
+    .hljs-literal {
+        color: #d4a373 !important;
+    }
+    .hljs-string,
+    .hljs-addition,
+    .hljs-attribute,
+    .hljs-regexp {
+        color: #9bb88e !important;
+    }
+    .hljs-number,
+    .hljs-symbol {
+        color: #dfbe8a !important;
+    }
+    .hljs-title,
+    .hljs-section,
+    .hljs-function .hljs-title {
+        color: #e6e3dc !important;
+    }
+    .hljs-type,
+    .hljs-class .hljs-title,
+    .hljs-title.class_ {
+        color: #c8b28e !important;
+    }
+    .hljs-variable,
+    .hljs-template-variable,
+    .hljs-name,
+    .hljs-tag {
+        color: #bdb8ad !important;
+    }
+    .hljs-meta {
+        color: #c99a6b !important;
+    }
+    .hljs-deletion {
+        color: #d47c71 !important;
+    }
+}
+
+::selection {
+    background-color: var(--accent-soft);
+    color: var(--accent);
 }
 
 @import "_partial/_header";
