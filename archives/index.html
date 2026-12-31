@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    
+        <link rel="alternate" type="application/rss+xml" title="RSS" href="https://kirraobj.github.io/atom.xml">
+    
+    
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>id :: k -&gt; k</title>
+    <meta name="title" content="id :: k -&gt; k">
+    <meta name="description" content="">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="https://kirraobj.github.io/foundation.min.css">
+    <link rel="stylesheet" href="https://kirraobj.github.io/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap">
+    
+    
+    <script src="https://kirraobj.github.io/highlight.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.hljs) {
+                hljs.highlightAll();
+            }
+        });
+    </script>
+</head>
+<body>
+    
+    <div class="page">
+        
+        <header class="header">
+            <div class="blog-title"><a href="https://kirraobj.github.io" class="logo">id :: k -&gt; k</a></div>
+            <div class="header-right">
+                <nav class="navbar">
+    <ul class="menu">
+        
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/" class="menu-item-link">主页</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/archives" class="current-menu-item-link">归档</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/about" class="menu-item-link">关于</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/atom.xml" class="menu-item-link">订阅</a>
+            
+        </li>
+        
+    </ul>
+</nav>
+
+                <button class="theme-toggle" type="button" id="theme-toggle" aria-label="切换明暗主题" title="切换明暗主题">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+        
+        <main class="main">
+            
+<section class="archive">
+    <ul class="post-archive">
+        
+        
+        
+        
+            
+        
+            
+        
+            
+        
+
+        
+        <li class="years">
+            
+            <div class="year">2026</div>
+            <ul class="year-items">
+                
+                <li class="post-item">
+                    <span class="post-date">12/31</span>
+                    <a href="https://kirraobj.github.io/2026-year-end-review/" class="post-title">2026 / 年终总结</a>
+                </li>
+                
+            </ul>
+        </li>
+        
+        <li class="years">
+            
+            <div class="year">2024</div>
+            <ul class="year-items">
+                
+                <li class="post-item">
+                    <span class="post-date">06/02</span>
+                    <a href="https://kirraobj.github.io/a-gentle-introduction-to-liquid-types/" class="post-title">[译] 简要介绍 Liquid Types</a>
+                </li>
+                
+                <li class="post-item">
+                    <span class="post-date">05/12</span>
+                    <a href="https://kirraobj.github.io/alexis-king-parse-don-t-validate/" class="post-title">[译] 解析，而非验证</a>
+                </li>
+                
+                <li class="post-item">
+                    <span class="post-date">04/04</span>
+                    <a href="https://kirraobj.github.io/matklad-why-lsp/" class="post-title">[译] 为什么我们需要 LSP?</a>
+                </li>
+                
+            </ul>
+        </li>
+        
+        <li class="years">
+            
+            <div class="year">0</div>
+            <ul class="year-items">
+                
+                <li class="post-item">
+                    <span class="post-date">04/02</span>
+                    <a href="https://kirraobj.github.io/refresh/" class="post-title">重启</a>
+                </li>
+                
+            </ul>
+        </li>
+        
+    </ul>
+</section>
+
+        </main>
+        
+        <p class="license"></p>
+        
+    </div>
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            var root = document.documentElement;
+            btn.addEventListener('click', function () {
+                var current = root.getAttribute('data-theme') || 'dark';
+                var next = current === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', next);
+                try {
+                    localStorage.setItem('theme', next);
+                } catch (e) {}
+            });
+        })();
+    </script>
+    
+</body>
+</html>

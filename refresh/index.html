@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    
+        <link rel="alternate" type="application/rss+xml" title="RSS" href="https://kirraobj.github.io/atom.xml">
+    
+    
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>重启 - id :: k -&gt; k</title>
+    <meta name="title" content="重启 - id :: k -&gt; k">
+    <meta name="description" content="">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="https://kirraobj.github.io/foundation.min.css">
+    <link rel="stylesheet" href="https://kirraobj.github.io/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap">
+    
+    
+    <script src="https://kirraobj.github.io/highlight.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.hljs) {
+                hljs.highlightAll();
+            }
+        });
+    </script>
+</head>
+<body>
+    
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+    <div class="page">
+        
+        <header class="header">
+            <div class="blog-title"><a href="https://kirraobj.github.io" class="logo">id :: k -&gt; k</a></div>
+            <div class="header-right">
+                <nav class="navbar">
+    <ul class="menu">
+        
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/" class="menu-item-link">主页</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/archives" class="menu-item-link">归档</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/about" class="menu-item-link">关于</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/atom.xml" class="menu-item-link">订阅</a>
+            
+        </li>
+        
+    </ul>
+</nav>
+
+                <button class="theme-toggle" type="button" id="theme-toggle" aria-label="切换明暗主题" title="切换明暗主题">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+        
+        <main class="main">
+            
+
+
+<article class="post">
+    <div class="post-header">
+        <h1 class="title">重启</h1>
+        
+        <div class="post-meta">
+            <span class="post-time">
+            
+                〇年四月二日
+            
+            </span>
+        </div>
+        
+    </div>
+    <div class="post-content">
+        <p>更换了 <code>Zola</code> 的主题，把以前的文章全部删了。本来想换成 <code>Typst</code>，但是感觉对于科学写作的需求不是太强。加上有一点性能上的小问题。</p>
+<p>希望自己能坚持下去。</p>
+
+    </div>
+</article>
+
+
+<div class="prev_next">
+<nav id="prev_next">
+    <div class="prev">
+        
+        <a class="nav-card" href="https://kirraobj.github.io/matklad-why-lsp/">
+            <span class="nav-label">← 上一篇</span>
+            <span class="article-nav-title">[译] 为什么我们需要 LSP?</span>
+        </a>
+        
+    </div>
+    <div class="next">
+        
+    </div>
+</nav>
+</div>
+
+
+<div class="post-comment">
+
+
+
+
+</div>
+
+        </main>
+        
+        <p class="license"></p>
+        
+    </div>
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            var root = document.documentElement;
+            btn.addEventListener('click', function () {
+                var current = root.getAttribute('data-theme') || 'dark';
+                var next = current === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', next);
+                try {
+                    localStorage.setItem('theme', next);
+                } catch (e) {}
+            });
+        })();
+    </script>
+    
+<script>
+    (function () {
+        var bar = document.getElementById('reading-progress');
+        function updateProgress() {
+            if (!bar) return;
+            var doc = document.documentElement;
+            var total = doc.scrollHeight - window.innerHeight;
+            var ratio = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
+            bar.style.width = (ratio * 100).toFixed(2) + '%';
+        }
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress, { passive: true });
+        updateProgress();
+
+        var tocItems = Array.prototype.slice.call(document.querySelectorAll('.toc-rail [data-toc-id]'));
+        var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-drawer a[data-toc-id]'));
+        if (!tocLinks.length || !('IntersectionObserver' in window)) return;
+
+        var headings = tocLinks.map(function (link) {
+            return document.getElementById(link.getAttribute('data-toc-id'));
+        }).filter(Boolean);
+
+        function setActive(id) {
+            tocItems.forEach(function (el) {
+                el.classList.toggle('is-active', el.getAttribute('data-toc-id') === id);
+            });
+        }
+
+        var visible = new Set();
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) visible.add(entry.target.id);
+                else visible.delete(entry.target.id);
+            });
+            for (var i = 0; i < headings.length; i++) {
+                if (visible.has(headings[i].id)) {
+                    setActive(headings[i].id);
+                    return;
+                }
+            }
+            var scrollPos = window.scrollY + 120;
+            var current = headings[0];
+            for (var j = 0; j < headings.length; j++) {
+                if (headings[j].offsetTop <= scrollPos) current = headings[j];
+            }
+            if (current) setActive(current.id);
+        }, { rootMargin: '-48px 0px -65% 0px', threshold: 0 });
+
+        headings.forEach(function (h) { observer.observe(h); });
+        if (headings[0]) setActive(headings[0].id);
+    })();
+
+    // Single-viewport native MP4 player (Safari / iOS / Chrome / Firefox safe):
+    // - Uses native <source type="video/mp4"> (NO blob: URLs -> full WebKit/AVFoundation Byte-Range support)
+    // - Lazy-attaches source only near viewport so 5 videos never compete for bandwidth
+    // - Plays only the video currently in view and pauses offscreen (single active GPU decoder)
+    // - Shows subtle copper play/pause pill on hover, pause, or Low Power Mode autoplay block
+    (function () {
+        var frames = Array.prototype.slice.call(document.querySelectorAll('.media-frame'));
+        if (!frames.length) return;
+
+        var state = new WeakMap();
+
+        function attachSource(st) {
+            if (st.attached) return;
+            st.attached = true;
+            st.frame.classList.add('is-loading');
+            var v = st.video;
+            v.preload = 'auto';
+            var srcEl = document.createElement('source');
+            srcEl.src = st.src;
+            srcEl.type = 'video/mp4';
+            v.appendChild(srcEl);
+            v.load();
+        }
+
+        function tryPlay(st) {
+            if (!st.attached || st.userPaused) return;
+            var v = st.video;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.playsInline = true;
+            v.loop = true;
+            var p = v.play();
+            if (p && typeof p.catch === 'function') {
+                p.catch(function () {
+                    st.frame.classList.remove('is-playing', 'is-loading');
+                    st.frame.classList.add('needs-play');
+                });
+            }
+        }
+
+        frames.forEach(function (frame) {
+            var v = frame.querySelector('video[data-src]');
+            if (!v) return;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.playsInline = true;
+            v.loop = true;
+
+            var st = {
+                frame: frame,
+                video: v,
+                src: v.getAttribute('data-src'),
+                attached: false,
+                visible: false,
+                userPaused: false
+            };
+            state.set(frame, st);
+
+            v.addEventListener('canplay', function () {
+                frame.classList.remove('is-loading');
+                if (st.visible && !st.userPaused && v.paused) tryPlay(st);
+            });
+            v.addEventListener('playing', function () {
+                frame.classList.remove('is-paused', 'needs-play', 'is-loading');
+                frame.classList.add('is-playing');
+            });
+            v.addEventListener('waiting', function () {
+                if (st.visible && !st.userPaused) frame.classList.add('is-loading');
+            });
+            v.addEventListener('pause', function () {
+                frame.classList.remove('is-playing');
+                if (st.userPaused) frame.classList.add('is-paused');
+            });
+
+            function togglePlay(e) {
+                if (e) e.stopPropagation();
+                if (!st.attached) {
+                    st.userPaused = false;
+                    attachSource(st);
+                    tryPlay(st);
+                    return;
+                }
+                if (v.paused) {
+                    st.userPaused = false;
+                    tryPlay(st);
+                } else {
+                    st.userPaused = true;
+                    v.pause();
+                }
+            }
+
+            frame.addEventListener('click', togglePlay);
+            var btn = frame.querySelector('.media-toggle');
+            if (btn) btn.addEventListener('click', togglePlay);
+        });
+
+        if ('IntersectionObserver' in window) {
+            var preloadObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    var st = state.get(entry.target);
+                    if (st) attachSource(st);
+                    preloadObs.unobserve(entry.target);
+                });
+            }, { rootMargin: '350px 0px' });
+
+            var playObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    var st = state.get(entry.target);
+                    if (!st) return;
+                    st.visible = entry.isIntersecting;
+                    if (entry.isIntersecting) {
+                        if (!st.attached) attachSource(st);
+                        if (!st.userPaused) tryPlay(st);
+                    } else if (st.attached && !st.video.paused) {
+                        st.video.pause();
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            frames.forEach(function (frame) {
+                preloadObs.observe(frame);
+                playObs.observe(frame);
+            });
+        } else {
+            frames.forEach(function (frame) {
+                var st = state.get(frame);
+                if (st) { st.visible = true; attachSource(st); tryPlay(st); }
+            });
+        }
+
+        document.addEventListener('touchstart', function () {
+            frames.forEach(function (frame) {
+                var st = state.get(frame);
+                if (st && st.visible && st.attached && !st.userPaused && st.video.paused) {
+                    tryPlay(st);
+                }
+            });
+        }, { once: true, passive: true });
+    })();
+</script>
+
+</body>
+</html>

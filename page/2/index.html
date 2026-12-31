@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    
+        <link rel="alternate" type="application/rss+xml" title="RSS" href="https://kirraobj.github.io/atom.xml">
+    
+    
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>id :: k -&gt; k</title>
+    <meta name="title" content="id :: k -&gt; k">
+    <meta name="description" content="">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="https://kirraobj.github.io/foundation.min.css">
+    <link rel="stylesheet" href="https://kirraobj.github.io/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap">
+    
+    
+    <script src="https://kirraobj.github.io/highlight.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.hljs) {
+                hljs.highlightAll();
+            }
+        });
+    </script>
+</head>
+<body>
+    
+    <div class="page">
+        
+        <header class="header">
+            <div class="blog-title"><a href="https://kirraobj.github.io" class="logo">id :: k -&gt; k</a></div>
+            <div class="header-right">
+                <nav class="navbar">
+    <ul class="menu">
+        
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/" class="current-menu-item-link">主页</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/archives" class="menu-item-link">归档</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/about" class="menu-item-link">关于</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/atom.xml" class="menu-item-link">订阅</a>
+            
+        </li>
+        
+    </ul>
+</nav>
+
+                <button class="theme-toggle" type="button" id="theme-toggle" aria-label="切换明暗主题" title="切换明暗主题">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+        
+        <main class="main">
+            
+<section class="posts">
+    
+    <article class="post-entry">
+        <a href="https://kirraobj.github.io/matklad-why-lsp/" class="post-row">
+            <div class="post-row-main">
+                <span class="post-date">
+                
+                    二〇二四年四月四日
+                
+                </span>
+                <h2 class="post-title">[译] 为什么我们需要 LSP?</h2>
+                
+                    
+                
+            </div>
+            <span class="post-arrow" aria-hidden="true">→</span>
+        </a>
+    </article>
+    
+    <article class="post-entry">
+        <a href="https://kirraobj.github.io/refresh/" class="post-row">
+            <div class="post-row-main">
+                <span class="post-date">
+                
+                    〇年四月二日
+                
+                </span>
+                <h2 class="post-title">重启</h2>
+                
+                    
+                
+            </div>
+            <span class="post-arrow" aria-hidden="true">→</span>
+        </a>
+    </article>
+    
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script>
+        var Home = location.href,
+        xhr,
+        xhrUrl = '';
+    
+        var Diaspora = {
+            L: function(url, f, err) {
+                if (url == xhrUrl) {
+                    return false;
+                }
+                xhrUrl = url;
+                if (xhr) {
+                    xhr.abort();
+                }
+                xhr = $.ajax({
+                    type: 'GET',
+                    url: url,
+                    timeout: 10000,
+                    success: function(data) {
+                        f(data);
+                        xhrUrl = '';
+                    },
+                    error: function(a, b, c) {
+                        if (b == 'abort') {
+                            err && err()
+                        } else {
+                            window.location.href = url;
+                        }
+                        xhrUrl = '';
+                    }
+                });
+            },
+            loading: function() {
+                var w = window.innerWidth;
+                var css = '<style class="loaderstyle" id="loaderstyle'+ w +'">'+
+                    '@-moz-keyframes loader'+ w +'{100%{background-position:'+ w +'px 0}}'+
+                    '@-webkit-keyframes loader'+ w +'{100%{background-position:'+ w +'px 0}}'+
+                    '.loader'+ w +'{-webkit-animation:loader'+ w +' 3s linear infinite;-moz-animation:loader'+ w +' 3s linear infinite;}'+
+                    '</style>';
+                $('.loaderstyle').remove()
+                $('head').append(css)
+                $('#loader').removeClass().addClass('loader'+ w).show()
+            },
+            loaded: function() {
+                $('#loader').removeClass().hide()
+            }
+        };
+    
+        $(function() {
+            $('body').on('click', function(e) {
+                var tag = $(e.target).attr('class') || '',
+                    rel = $(e.target).attr('rel') || '';
+                if (!tag && !rel) return;
+                switch (true) {
+                    // next page
+                    case (tag.indexOf('more') != -1):
+                        tag = $('.more');
+                        if (tag.data('status') == 'loading') {
+                            return false
+                        }
+                        var num = parseInt(tag.data('page')) || 1;
+                        if (num == 1) {
+                            tag.data('page', 1)
+                        }
+                        tag.html("旧文").data('status', 'loading')
+                        Diaspora.loading()
+                        Diaspora.L(tag.attr('href'), function(data) {
+                            tag.hide();
+                            $('.license').hide();
+                            var link = $(data).find('.more').attr('href');
+                            if (link) {
+                                tag.attr('href', link).html("旧文").data('status', 'loaded')
+                                tag.data('page', parseInt(tag.data('page')) + 1)
+                            }
+
+                            var tempScrollTop = $(window).scrollTop();
+                            $('.main').append($(data).find('.posts'))
+                            $(window).scrollTop(tempScrollTop + 100);
+                            Diaspora.loaded()
+                            //$('html,body').animate({ scrollTop: tempScrollTop + 400 }, 500);
+                            if (link !== '/' && link != '') {
+                                $('.main').append($(data).find('.page-nav'))
+                            }
+                        }, function() {
+                            tag.html("旧文").data('status', 'loaded')
+                        })
+                        return false;
+                        break;
+                    default:
+                        return true;
+                        break;
+                }
+            });
+        })
+    </script>
+    
+    <nav class="page-nav">
+      <a href="" class="more">旧文</a>
+    </nav>
+
+
+        </main>
+        
+        <p class="license"></p>
+        
+    </div>
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            var root = document.documentElement;
+            btn.addEventListener('click', function () {
+                var current = root.getAttribute('data-theme') || 'dark';
+                var next = current === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', next);
+                try {
+                    localStorage.setItem('theme', next);
+                } catch (e) {}
+            });
+        })();
+    </script>
+    
+</body>
+</html>

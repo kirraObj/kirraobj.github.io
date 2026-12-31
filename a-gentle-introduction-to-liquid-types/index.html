@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    
+        <link rel="alternate" type="application/rss+xml" title="RSS" href="https://kirraobj.github.io/atom.xml">
+    
+    
+    
+        
+    
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[译] 简要介绍 Liquid Types - id :: k -&gt; k</title>
+    <meta name="title" content="[译] 简要介绍 Liquid Types - id :: k -&gt; k">
+    <meta name="description" content="">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="https://kirraobj.github.io/foundation.min.css">
+    <link rel="stylesheet" href="https://kirraobj.github.io/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&display=swap">
+    
+    
+    <script src="https://kirraobj.github.io/highlight.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.hljs) {
+                hljs.highlightAll();
+            }
+        });
+    </script>
+</head>
+<body>
+    
+<div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+    <div class="page">
+        
+        <header class="header">
+            <div class="blog-title"><a href="https://kirraobj.github.io" class="logo">id :: k -&gt; k</a></div>
+            <div class="header-right">
+                <nav class="navbar">
+    <ul class="menu">
+        
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/" class="menu-item-link">主页</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/archives" class="menu-item-link">归档</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/about" class="menu-item-link">关于</a>
+            
+        </li>
+        
+        <li class="menu-item">
+            
+            
+            
+            
+            <a href="https://kirraobj.github.io/atom.xml" class="menu-item-link">订阅</a>
+            
+        </li>
+        
+    </ul>
+</nav>
+
+                <button class="theme-toggle" type="button" id="theme-toggle" aria-label="切换明暗主题" title="切换明暗主题">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+        
+        <main class="main">
+            
+
+<nav class="toc-rail" aria-label="章节导航">
+    <div class="toc-ticks" aria-hidden="true">
+        
+        <span class="toc-tick level-2" data-toc-id="jie-gou-vs-yu-yi-shu-xing"></span>
+            
+        
+        <span class="toc-tick level-2" data-toc-id="tong-guo-lei-xing-gui-fan-fang-zhi-chu-ling-cuo-wu"></span>
+            
+        
+        <span class="toc-tick level-2" data-toc-id="gui-fan-yan-zheng"></span>
+            
+        
+        <span class="toc-tick level-2" data-toc-id="yan-shen-yue-du"></span>
+            
+        
+        <span class="toc-tick level-2" data-toc-id="zong-er-yan-zhi"></span>
+            
+        
+    </div>
+    <div class="toc-drawer">
+        <p class="toc-drawer-title">Index</p>
+        <ul>
+            
+            <li>
+                <a href="#jie-gou-vs-yu-yi-shu-xing" data-toc-id="jie-gou-vs-yu-yi-shu-xing">结构 vs. 语义属性</a>
+                
+            </li>
+            
+            <li>
+                <a href="#tong-guo-lei-xing-gui-fan-fang-zhi-chu-ling-cuo-wu" data-toc-id="tong-guo-lei-xing-gui-fan-fang-zhi-chu-ling-cuo-wu">通过类型规范防止除零错误</a>
+                
+            </li>
+            
+            <li>
+                <a href="#gui-fan-yan-zheng" data-toc-id="gui-fan-yan-zheng">规范验证</a>
+                
+            </li>
+            
+            <li>
+                <a href="#yan-shen-yue-du" data-toc-id="yan-shen-yue-du">延伸阅读</a>
+                
+            </li>
+            
+            <li>
+                <a href="#zong-er-yan-zhi" data-toc-id="zong-er-yan-zhi">总而言之</a>
+                
+            </li>
+            
+        </ul>
+    </div>
+</nav>
+
+
+<article class="post">
+    <div class="post-header">
+        <h1 class="title">[译] 简要介绍 Liquid Types</h1>
+        
+        <div class="post-meta">
+            <span class="post-time">
+            
+                二〇二四年六月二日
+            
+            </span>
+        </div>
+        
+    </div>
+    <div class="post-content">
+        <blockquote>
+<p><a rel="external" href="https://goto.ucsd.edu/~ucsdpl-blog/liquidtypes/2015/09/19/liquid-types/">原文</a>由 UCSD The Programming Systems Group 发表。</p>
+</blockquote>
+<p>类型系统已成功用于编译时期捕捉到潜在的错误，比如我们无法用 Boolean 除以 Int。然而，即使是没有类型错误的程序也可能出错，比如将 Int 除以零通常会抛出一个运行时异常。</p>
+<p>Liquid Types 通过引入逻辑谓词（Logical Predicates）扩展现有的类型系统，使我们能够指定并自动验证代码的语义属性（Semantic Properties）。</p>
+<h1 id="jie-gou-vs-yu-yi-shu-xing">结构 vs. 语义属性</h1>
+<p>大多数类型系统依赖于其值的结构进行推理。Int 和 Boolean 具有不同的结构，通常在内部表示方式上有所不同，并且可以使用不同的操作集：即 Int 可以进行除法运算，而 Boolean 可以进行合取运算（Conjuncted）。</p>
+<p>结构之外，值还具有语义属性。Liquid Types 通过逻辑谓词扩展了现有的类型系统，使我们能够指定值的语义属性。例如，Int 类型可以通过逻辑谓词来描述非零的整数：</p>
+<pre><code data-lang="haskell">{v : Int | v /= 0}
+</code></pre>
+<p>或者用来描述自然数（Natural Numbers）：</p>
+<pre><code data-lang="haskell">{v : Int | v &gt;= 0}
+</code></pre>
+<p>由于 Liquid Types 能够描述值的语义，使我们可以静态地捕捉语义类型错误，例如上面阐述的除零案例。</p>
+<h1 id="tong-guo-lei-xing-gui-fan-fang-zhi-chu-ling-cuo-wu">通过类型规范防止除零错误</h1>
+<p>一个除法操作符的类型签名，给定两个 Int，得到另一个 Int。</p>
+<pre><code data-lang="haskell">div :: Int -&gt; Int -&gt; Int
+</code></pre>
+<p>该类型签名有效地规定了操作符的结构。如果我们的程序可以编译，所有传给 <code>div</code> 的参数都是 Int，而不可能是 Boolean。</p>
+<p>使用 Liquid Types，我们可以精炼（Refine）类型签名来描述操作符的语义属性，特别是除数不应该为零。</p>
+<pre><code data-lang="haskell">div :: Int -&gt; {v : Int | v /= 0} -&gt; Int
+</code></pre>
+<p>上述类型为 <code>div</code> 操作符进行了规范。如果程序通过了上述类型检查，编译器在编译时就会验证 <code>div</code> 的第二个参数是否不同于零，从而防止除零运行时异常。接下来我们看看这个验证是如何进行的。</p>
+<h1 id="gui-fan-yan-zheng">规范验证</h1>
+<p>验证是给定代码和一些规范（这里是以类型签名的形式）的过程，决定代码是否满足这些规范。</p>
+<p>考虑 <code>div</code> 操作符的三种求值情况：<code>good</code>、<code>bad</code> 和 <code>impr (Imprecise)</code>：</p>
+<pre><code data-lang="haskell">good = div 42 one  -- OK
+bad  = div 42 zero -- 类型错误
+impr = div 42 nat  -- 类型错误
+
+one  :: { v : Int | 0 &lt; v  }
+one  = 1
+
+zero :: { v : Int | 0 == v }
+zero = 0
+
+nat  :: { v : Int | 0 &lt;= v }
+nat  = 42
+</code></pre>
+<p>验证将决定只有 <code>good</code> 是正确求值了 <code>div</code>，过程如下。</p>
+<p>首先，它触发子类型查询。<code>t1</code> 是 <code>t2</code> 的子类型，如果每个具有 <code>t1</code> 类型的表达式也具有 <code>t2</code> 类型，则记做 <code>t1 &lt;: t2</code>。</p>
+<p>在我们的例子中，子类型查询将检查在每次求值 <code>div</code> 时，除数的类型是否是规范中第二个参数的子类型，即 <code>{v : Int | v /= 0}</code>。例如，<code>good</code> 将触发以下子类型查询：</p>
+<pre><code data-lang="haskell">{v : Int | 0 &lt; v} &lt;: {v : Int | 0 /= v}
+</code></pre>
+<p>然后，通过蕴涵检查（Implication checking）解决子类型查询。如果 <code>p ⟹ q</code> 则 <code>{v : Int | p } &lt;: {v : Int | q }</code> 成立，例如：</p>
+<pre><code data-lang="haskell">{v : Int | 0 &lt; v} &lt;: {v : Int | 0 /= v}
+</code></pre>
+<p>等价于</p>
+<pre><code data-lang="haskell">∀ v. 0 &lt; v ⟹ 0 ≠ v
+</code></pre>
+<p>因此 <code>good</code> 的验证成功，因为 <code>0 &lt; v ⟹ 0 ≠ v</code>，但 <code>bad</code> 和 <code>impr</code> 的验证失败，因为 <code>0 = v ⟹ 0 ≠ v</code> 和 <code>0 ≤ v ⟹ 0 ≠ v</code> 都不成立。</p>
+<p>请注意，类型为你的程序提供了一种抽象。当我们定义 <code>nat</code> 时，我们将值 42 抽象为一个自然数，即 <code>nat :: {v : Int | 0 &lt;= v}</code>。这对于 42 来说是一个正确的规范，但不够精确，因为它忽略了 42 不是 0 的信息，因此 42 是一个好的除数。简而言之，我们的分析并不完全，因为它可能会产生并非真正错误的类型错误。好的一面是，我们的分析是可靠的，如果它说 OK，就一定不会违反规范。</p>
+<h1 id="yan-shen-yue-du">延伸阅读</h1>
+<p>2008 年，Rondon、Kawaguchi 和 Jhala 在 UCSD 的 ProgSys 小组<a rel="external" href="https://goto.ucsd.edu/~rjhala/liquid/liquid_types.pdf">引入了</a> Liquid Types（Logically Qualified Data Types）。从那时起，它们已被用于规范和验证 ML、C 和 Haskell。</p>
+<p>Liquid Types 是依值类型（Dependent Types），即类型依赖于任意表达式，类似于我们在 Coq、Agda 等中看到的类型。</p>
+<p>Liquid Types 是精炼类型（Refinement Types），即在基本类型的基础上，通过逻辑谓词进一步限定的类型。这些逻辑谓词不能是任意的表达式（如依值类型），而是从一个<a rel="external" href="https://en.wikipedia.org/wiki/Sublanguage">子语言</a> （Sub-Language）中抽取的表达式。精炼类型系统的例子包括 DML、Sage 和 F* 等。</p>
+<p>Liquid Types 是一种受约束的精炼类型，其中的逻辑谓词来自一个具有可判定性的子语言，即一个可以进行蕴含检查的逻辑语言。例子包括无量词理论，如整数线性算术（Linear Arithmetic over Integers）、数组理论（Theory of Arrays）和集合论（Sets Theory）等。这些理论的一个共同特点是它们允许我们通过算法来确定逻辑表达式的真值，从而实现自动化的类型验证。</p>
+<p>由于我们使用的约束是具有可判定性的（Decidable），我们可以可靠地使用 SMT-Solvers 来进行蕴含检查。这意味着，类型检查可以简化为蕴含检查，从而使得 Liquid Types 允许可判定性的类型检查和类型推断。</p>
+<p>另一方面，可判定性的约束在语法上对规范语言产生了限制。使用可判定性逻辑究竟能表示哪些规范，这仍然是一个开放的问题。然而，通过使用抽象（Abstract）或有界精炼类型（Bounded Refinement Types）等技巧，我们可以在仅使用可判定性逻辑的情况下表达复杂的语义属性。</p>
+<h1 id="zong-er-yan-zhi">总而言之</h1>
+<p>Liquid Types 提供了一种通过受约束的依值类型来规范和自动验证代码语义属性的方法。它们使用一种具有可判定性的逻辑子语言来描述这些约束条件，从而实现了一个高度自动化的类型系统，并且减少了对显式类型注释的需求。</p>
+
+    </div>
+</article>
+
+
+<div class="prev_next">
+<nav id="prev_next">
+    <div class="prev">
+        
+        <a class="nav-card" href="https://kirraobj.github.io/2026-year-end-review/">
+            <span class="nav-label">← 上一篇</span>
+            <span class="article-nav-title">2026 / 年终总结</span>
+        </a>
+        
+    </div>
+    <div class="next">
+        
+        <a class="nav-card" href="https://kirraobj.github.io/alexis-king-parse-don-t-validate/">
+            <span class="nav-label">下一篇 →</span>
+            <span class="article-nav-title">[译] 解析，而非验证</span>
+        </a>
+        
+    </div>
+</nav>
+</div>
+
+
+<div class="post-comment">
+
+
+
+
+</div>
+
+        </main>
+        
+        <p class="license"></p>
+        
+    </div>
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            var root = document.documentElement;
+            btn.addEventListener('click', function () {
+                var current = root.getAttribute('data-theme') || 'dark';
+                var next = current === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', next);
+                try {
+                    localStorage.setItem('theme', next);
+                } catch (e) {}
+            });
+        })();
+    </script>
+    
+<script>
+    (function () {
+        var bar = document.getElementById('reading-progress');
+        function updateProgress() {
+            if (!bar) return;
+            var doc = document.documentElement;
+            var total = doc.scrollHeight - window.innerHeight;
+            var ratio = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
+            bar.style.width = (ratio * 100).toFixed(2) + '%';
+        }
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress, { passive: true });
+        updateProgress();
+
+        var tocItems = Array.prototype.slice.call(document.querySelectorAll('.toc-rail [data-toc-id]'));
+        var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-drawer a[data-toc-id]'));
+        if (!tocLinks.length || !('IntersectionObserver' in window)) return;
+
+        var headings = tocLinks.map(function (link) {
+            return document.getElementById(link.getAttribute('data-toc-id'));
+        }).filter(Boolean);
+
+        function setActive(id) {
+            tocItems.forEach(function (el) {
+                el.classList.toggle('is-active', el.getAttribute('data-toc-id') === id);
+            });
+        }
+
+        var visible = new Set();
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) visible.add(entry.target.id);
+                else visible.delete(entry.target.id);
+            });
+            for (var i = 0; i < headings.length; i++) {
+                if (visible.has(headings[i].id)) {
+                    setActive(headings[i].id);
+                    return;
+                }
+            }
+            var scrollPos = window.scrollY + 120;
+            var current = headings[0];
+            for (var j = 0; j < headings.length; j++) {
+                if (headings[j].offsetTop <= scrollPos) current = headings[j];
+            }
+            if (current) setActive(current.id);
+        }, { rootMargin: '-48px 0px -65% 0px', threshold: 0 });
+
+        headings.forEach(function (h) { observer.observe(h); });
+        if (headings[0]) setActive(headings[0].id);
+    })();
+
+    // Single-viewport native MP4 player (Safari / iOS / Chrome / Firefox safe):
+    // - Uses native <source type="video/mp4"> (NO blob: URLs -> full WebKit/AVFoundation Byte-Range support)
+    // - Lazy-attaches source only near viewport so 5 videos never compete for bandwidth
+    // - Plays only the video currently in view and pauses offscreen (single active GPU decoder)
+    // - Shows subtle copper play/pause pill on hover, pause, or Low Power Mode autoplay block
+    (function () {
+        var frames = Array.prototype.slice.call(document.querySelectorAll('.media-frame'));
+        if (!frames.length) return;
+
+        var state = new WeakMap();
+
+        function attachSource(st) {
+            if (st.attached) return;
+            st.attached = true;
+            st.frame.classList.add('is-loading');
+            var v = st.video;
+            v.preload = 'auto';
+            var srcEl = document.createElement('source');
+            srcEl.src = st.src;
+            srcEl.type = 'video/mp4';
+            v.appendChild(srcEl);
+            v.load();
+        }
+
+        function tryPlay(st) {
+            if (!st.attached || st.userPaused) return;
+            var v = st.video;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.playsInline = true;
+            v.loop = true;
+            var p = v.play();
+            if (p && typeof p.catch === 'function') {
+                p.catch(function () {
+                    st.frame.classList.remove('is-playing', 'is-loading');
+                    st.frame.classList.add('needs-play');
+                });
+            }
+        }
+
+        frames.forEach(function (frame) {
+            var v = frame.querySelector('video[data-src]');
+            if (!v) return;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.playsInline = true;
+            v.loop = true;
+
+            var st = {
+                frame: frame,
+                video: v,
+                src: v.getAttribute('data-src'),
+                attached: false,
+                visible: false,
+                userPaused: false
+            };
+            state.set(frame, st);
+
+            v.addEventListener('canplay', function () {
+                frame.classList.remove('is-loading');
+                if (st.visible && !st.userPaused && v.paused) tryPlay(st);
+            });
+            v.addEventListener('playing', function () {
+                frame.classList.remove('is-paused', 'needs-play', 'is-loading');
+                frame.classList.add('is-playing');
+            });
+            v.addEventListener('waiting', function () {
+                if (st.visible && !st.userPaused) frame.classList.add('is-loading');
+            });
+            v.addEventListener('pause', function () {
+                frame.classList.remove('is-playing');
+                if (st.userPaused) frame.classList.add('is-paused');
+            });
+
+            function togglePlay(e) {
+                if (e) e.stopPropagation();
+                if (!st.attached) {
+                    st.userPaused = false;
+                    attachSource(st);
+                    tryPlay(st);
+                    return;
+                }
+                if (v.paused) {
+                    st.userPaused = false;
+                    tryPlay(st);
+                } else {
+                    st.userPaused = true;
+                    v.pause();
+                }
+            }
+
+            frame.addEventListener('click', togglePlay);
+            var btn = frame.querySelector('.media-toggle');
+            if (btn) btn.addEventListener('click', togglePlay);
+        });
+
+        if ('IntersectionObserver' in window) {
+            var preloadObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    var st = state.get(entry.target);
+                    if (st) attachSource(st);
+                    preloadObs.unobserve(entry.target);
+                });
+            }, { rootMargin: '350px 0px' });
+
+            var playObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    var st = state.get(entry.target);
+                    if (!st) return;
+                    st.visible = entry.isIntersecting;
+                    if (entry.isIntersecting) {
+                        if (!st.attached) attachSource(st);
+                        if (!st.userPaused) tryPlay(st);
+                    } else if (st.attached && !st.video.paused) {
+                        st.video.pause();
+                    }
+                });
+            }, { threshold: 0.15 });
+
+            frames.forEach(function (frame) {
+                preloadObs.observe(frame);
+                playObs.observe(frame);
+            });
+        } else {
+            frames.forEach(function (frame) {
+                var st = state.get(frame);
+                if (st) { st.visible = true; attachSource(st); tryPlay(st); }
+            });
+        }
+
+        document.addEventListener('touchstart', function () {
+            frames.forEach(function (frame) {
+                var st = state.get(frame);
+                if (st && st.visible && st.attached && !st.userPaused && st.video.paused) {
+                    tryPlay(st);
+                }
+            });
+        }, { once: true, passive: true });
+    })();
+</script>
+
+</body>
+</html>

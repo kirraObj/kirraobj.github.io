@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-cn">
+    <title></title>
+    <link rel="self" type="application/atom+xml" href="https://kirraobj.github.io/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://kirraobj.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-31T00:00:00+00:00</updated>
+    <id>https://kirraobj.github.io/atom.xml</id>
+    <entry xml:lang="zh-cn">
+        <title>2026 / 年终总结</title>
+        <published>2026-12-31T00:00:00+00:00</published>
+        <updated>2026-12-31T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://kirraobj.github.io/2026-year-end-review/"/>
+        <id>https://kirraobj.github.io/2026-year-end-review/</id>
+        
+        <content type="html" xml:base="https://kirraobj.github.io/2026-year-end-review/">&lt;p&gt;很多想法和变化早在一两年前就已经发生了，只不过今年突然有了记录的欲望。与其说是年终总结，不如说是给现在的自己留一个 Snapshot —— 最有趣的事情大概在于，我今天的很多想法在未来一定会变，但如果几年后回过头来看，还能清晰地记得自己当年究竟是怎么理解这个世界、又是怎么理解自己的，那应该会挺有意思的。&lt;/p&gt;
+&lt;p&gt;今年没有实现财富自由，没有做出什么伟大的作品，甚至很多年初想做的事情到现在也没有完成。依然有许多尚未解决的问题，也依然会因为现实与预期之间的差距而感到焦虑。&lt;/p&gt;
+&lt;p&gt;但整体而言，我还挺喜欢现在的自己的。&lt;/p&gt;
+&lt;h2 id=&quot;part-01-zhi-ye-shen-fen-yu-chuang-zuo-yu-wang&quot;&gt;Part 01. 职业身份与创作欲望&lt;/h2&gt;
+&lt;p&gt;其实一段时间之前，我就意识到自己大概不是那种对写代码有着极端热爱，并且在这件事情上有着极高天赋的人。和那些 Linux Kernel Maintainer，或者在很优秀的大学研究计算机科学的 PhD 相比，我想我对计算机科学本身的兴趣和他们是有所不同的。&lt;/p&gt;
+&lt;p&gt;早些年对自己的职业规划还挺有意思的。总的来说就是试图理解各种技术背后的原理，那时候对于技术的追求，一部分来自好奇心，另一部分可能来自某种身份认同。我希望自己能够成为一个技术上足够优秀的人，能够理解别人理解不了的东西，解决别人解决不了的问题，并以此作为对自身能力的一种证明。&lt;/p&gt;
+&lt;p&gt;后来逐渐意识到，自己过去之所以喜欢写代码，更多是因为编程过程中产生的心流，以及将一个抽象的想法转化为现实所带来的满足感，而非真的对什么 Theory 有着多么浓厚的兴趣。我依然会欣赏漂亮的技术实现，会对巧妙的工程设计感到兴奋，也能从解决复杂技术问题中获得快乐。但如果让我将接下来十几年的人生投入到某个非常细分的技术领域，我想自己大概是不愿意的。&lt;/p&gt;
+&lt;p&gt;逐渐摆脱了「一定要成为一个很厉害的程序员」这种执念之后，反而发现自己每天都过得挺开心的。无论是与人打交道、理解业务、研究商业模式，还是学习 UI/UX Design 相关的知识，在自己做的东西里面输出自己的品味，我都觉得很有意思。讨论一个产品为什么成立、用户为什么会产生某种行为，也常常让我乐在其中。&lt;/p&gt;
+&lt;p&gt;这种变化并不意味着失去了对技术的兴趣。只是相比于将技术能力本身作为最终追求，我现在更关心这些能力能够被用来做什么。职业本质上只是一种参与社会生产的方式，没有必要将其上升为某种人格属性，更没有必要为了维持一个职业身份而主动限制自己的可能性。&lt;/p&gt;
+&lt;p&gt;如果要追溯自己最原始的创作欲望，可能还是得回到小时候接触 Minecraft 的那段时间。&lt;/p&gt;
+&lt;p&gt;Minecraft 是一个非常特殊的创作媒介。它让一个年龄很小、没有什么社会资源，也没有接受过专业训练的人，能够以相对低廉的成本搭建一个属于自己的世界，并让一群素不相识的人参与其中。做一张地图、写一个插件、设计一个自己觉得很有意思的机制，然后真的有人愿意花自己的时间在里面玩。我觉得这种创作者在年龄很小的时候就能够获得的正反馈，在我身上体现得尤为明显。&lt;/p&gt;
+&lt;p&gt;直到今天，我依然非常非常喜欢自己的作品被别人体验的感觉。无论是好评、差评，还是有人因为某个恶心的机制骂我老妈子在天上飞下不来了，我其实都觉得挺有意思。有人会研究游戏中的机制，有人会发现连设计者自己都没有考虑到的玩法，有人会因为一个设计与其他玩家产生争论，也有人会主动记录和传播自己的游戏体验。大多数玩家甚至不知道这些东西是谁做的，他们不关心代码有多漂亮，不关心用了什么框架，也不关心为了实现某个功能究竟付出了多少时间。&lt;/p&gt;
+&lt;p&gt;一个原本只存在于我脑子里的想法，在被实现之后开始脱离我的控制，成为其他人生活体验的一部分。我始终觉得，这是一件很奇妙的事情。&lt;/p&gt;
+&lt;p&gt;最近也经常想起 2019 年至 2021 年左右的 Minecraft PVP 社区。我一直觉得那个时期的一些竞技服务器拥有一种非常独特的「潮牌感」。这也是我对于产品设计、审美表达以及产品辨识度最早的一部分认知来源。&lt;/p&gt;
+&lt;p&gt;对于没有接触过 Minecraft PVP 的人来说，可能很难想象 Minecraft 这样一款以沙盒生存和自由建造为主要内容的游戏，实际上拥有一个相对独立的竞技游戏生态。特别是在 Minecraft Java Edition 1.7 / 1.8 的战斗体系下，围绕玩家之间的竞技对抗，逐渐发展出了大量专门的游戏模式、第三方客户端、竞技服务器、赛事以及内容创作者，形成了一套相对完整的亚文化。&lt;/p&gt;
+&lt;p&gt;其中有一种非常典型的服务器形态，叫作 Practice Server。可以将其理解为一个基于 Minecraft 战斗系统构建的竞技游戏平台。玩家不需要经历原版生存模式中的资源收集和装备制作过程，而是直接选择一个游戏模式，通过 Matchmaking 进入独立的竞技场，与拥有相同初始装备和资源的其他玩家进行对抗。服务器通常提供 Ranked 与 Unranked 两种匹配队列，以及基于 Elo 等评分机制构建的排行榜。&lt;/p&gt;
+&lt;p&gt;不同的游戏模式通常被称为 Kit。一个 Kit 除了定义玩家的初始装备，也可以拥有独立的游戏规则与胜利条件。例如 Sumo 要求玩家将对手击退至竞技场之外，BuildUHC 允许玩家在战斗中使用方块、弓箭、水和岩浆等资源，而 NoDebuff 则是那个时期非常具有代表性的一种近身竞技模式。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;media-frame&quot;&gt;
+&lt;video data-src=&quot;fig01_practice_lobby.mp4?v=30fps&quot; poster=&quot;fig01_practice_lobby.jpg?v=30fps&quot; width=&quot;720&quot; height=&quot;440&quot; loop muted playsinline preload=&quot;none&quot; aria-label=&quot;Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay.&quot;&gt;&lt;/video&gt;
+&lt;button class=&quot;media-toggle&quot; type=&quot;button&quot; aria-label=&quot;播放或暂停&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始装备，包括钻石剑、钻石盔甲、末影珍珠、速度药水、抗火药水，以及占据背包大部分空间的瞬间治疗药水。玩家需要在一个相对空旷的竞技场中进行持续对抗，直到其中一方死亡。NoDebuff 这一名称也来源于其装备配置不包含用于削弱对手的负面效果药水。&lt;/p&gt;
+&lt;p&gt;由于治疗药水的存在，NoDebuff 的战斗通常并不是一个单纯追求瞬时击杀的过程，而是在交战、承受伤害、脱离交战、治疗和重新交战之间不断循环。治疗药水本身是一种有限资源，而且作为具有飞行轨迹和范围效果的投掷物，其实际治疗效果也会受到玩家移动方向、投掷角度以及使用时机的影响。因此，除了瞄准、点击、走位以及对击退机制的掌握之外，生命值管理（Health Management）、治疗资源管理（Potion Management）和战斗节奏（Combat Tempo）也是这个模式的重要组成部分。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;media-frame&quot;&gt;
+&lt;video data-src=&quot;fig02_nodebuff_loop.mp4?v=30fps&quot; poster=&quot;fig02_nodebuff_loop.jpg?v=30fps&quot; width=&quot;720&quot; height=&quot;440&quot; loop muted playsinline preload=&quot;none&quot; aria-label=&quot;Figure 02. A typical NoDebuff inventory and combat loop.&quot;&gt;&lt;/video&gt;
+&lt;button class=&quot;media-toggle&quot; type=&quot;button&quot; aria-label=&quot;播放或暂停&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 02. A typical NoDebuff inventory and combat loop.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;玩家既可以通过持续建立伤害优势，逐渐消耗对手的治疗资源，也可以通过短时间内的连续攻击，使对手来不及完成治疗，在背包中仍然拥有大量剩余药水的情况下直接死亡。后者在社区中通常被称为 Quick Drop。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;media-frame&quot;&gt;
+&lt;video data-src=&quot;fig_quick_drop.mp4?v=30fps&quot; poster=&quot;fig_quick_drop.jpg?v=30fps&quot; width=&quot;720&quot; height=&quot;404&quot; loop muted playsinline preload=&quot;none&quot; aria-label=&quot;Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched.&quot;&gt;&lt;/video&gt;
+&lt;button class=&quot;media-toggle&quot; type=&quot;button&quot; aria-label=&quot;播放或暂停&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;有意思的是，即使不同服务器提供的是同一种 NoDebuff，它们所产生的实际竞技体验也可能存在相当明显的差异。&lt;/p&gt;
+&lt;p&gt;2019—2021 年左右，Syuu.net 是国内 Minecraft PVP 玩家非常熟悉的一家日本竞技服务器。受当时网络基础设施和跨境网络延迟的限制，许多国际竞技服务器对于国内玩家而言并不具备特别理想的游玩条件，而 Syuu.net 曾经面向中国玩家提供专门的网络加速节点，因此成为那个时期相当一部分国内玩家的竞技场所。在我的印象中，当时国内玩家所熟悉的 NoDebuff 很大程度上以 S2P2 为代表。随着 Minemen Club 等国际竞技服务器逐渐完善亚洲地区的基础设施，越来越多国内玩家开始接触 S3P2，这种配置也逐渐成为主流的竞技形式之一。&lt;/p&gt;
+&lt;p&gt;两者在装备配置上的区别其实非常简单：&lt;/p&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;配置&lt;/th&gt;&lt;th&gt;武器&lt;/th&gt;&lt;th&gt;护甲&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;S2P2&lt;/td&gt;&lt;td&gt;锋利 II&lt;/td&gt;&lt;td&gt;保护 II&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;S3P2&lt;/td&gt;&lt;td&gt;锋利 III&lt;/td&gt;&lt;td&gt;保护 II&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;在双方防御属性和治疗资源保持不变的情况下，S3P2 将钻石剑的锋利附魔从 II 提升至 III，提高了整个竞技系统的伤害输出。&lt;/p&gt;
+&lt;p&gt;从工程实现来看，这可能只是改了一个数值，甚至不需要动任何游戏逻辑。但从游戏设计的角度来看，它直接改变了整个竞技系统对于操作失误的敏感程度。&lt;/p&gt;
+&lt;p&gt;由于双方的伤害输出同时提高，竞技系统依然保持对称性，但双方共同面对的生存压力和操作要求都发生了变化。更高的伤害输出压缩了玩家的决策窗口，降低了战斗过程中的容错率。玩家需要更加准确地判断自己的剩余生命值，预测下一轮攻击可能造成的伤害，并在进攻与治疗之间保持更加稳定的节奏。原本在 S2P2 中可以被容忍的一次治疗延迟，在 S3P2 中可能就会直接导致一场比赛的结束。与此同时，进攻方也拥有更多将对手的操作失误转化为击杀的机会。&lt;/p&gt;
+&lt;p&gt;至少从我个人的游玩体验来看，S3P2 对双方玩家的操作稳定性、生命值管理和临场判断都有着更高的要求，Quick Drop 也更加容易发生。这并不意味着 S3P2 就是一种更加优秀的设计，而是两种不同的参数配置形成了不同的竞技体验，并逐渐塑造出了不同的玩家操作习惯。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;media-frame&quot;&gt;
+&lt;video data-src=&quot;fig03_s2p2_vs_s3p2.mp4?v=30fps&quot; poster=&quot;fig03_s2p2_vs_s3p2.jpg?v=30fps&quot; width=&quot;800&quot; height=&quot;394&quot; loop muted playsinline preload=&quot;none&quot; aria-label=&quot;Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance.&quot;&gt;&lt;/video&gt;
+&lt;button class=&quot;media-toggle&quot; type=&quot;button&quot; aria-label=&quot;播放或暂停&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;类似的差异还存在于 Knockback（击退机制）和药水投掷物机制之中。即使是几组不同的击退参数，也可能让同一套战斗机制产生完全不同的操作反馈。这些东西在实现层面未必有多么复杂，但如何选择这些参数，以及如何让不同系统之间的反馈形成一致的体验，本身就是一种设计能力。&lt;/p&gt;
+&lt;p&gt;除此之外，那个时期的 Minecraft PVP 服务器在视觉表达和社区文化上也拥有非常明显的差异。不同服务器的竞技场往往有各自鲜明的风格偏好，再加上长期活跃于其中的玩家群体、内容创作者，以及围绕它们形成的视频剪辑风格和音乐审美，最终共同构成了一种非常独特的 Product Identity。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;media-frame&quot;&gt;
+&lt;video data-src=&quot;fig04_server_identities.mp4?v=30fps&quot; poster=&quot;fig04_server_identities.jpg?v=30fps&quot; width=&quot;720&quot; height=&quot;448&quot; loop muted playsinline preload=&quot;none&quot; aria-label=&quot;Figure 05. Visual identity across different Practice servers.&quot;&gt;&lt;/video&gt;
+&lt;button class=&quot;media-toggle&quot; type=&quot;button&quot; aria-label=&quot;播放或暂停&quot;&gt;&lt;/button&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 05. Visual identity across different Practice servers.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;有些服务器即使将游戏画面中的 Scoreboard 完全遮掉，一个长期活跃于这个社区的玩家依然能够通过竞技场的视觉风格、击退反馈，甚至视频创作者的剪辑风格，辨认出这是哪个服务器。&lt;/p&gt;
+&lt;p&gt;这也是为什么我一直觉得那个时期的 Minecraft PVP 服务器拥有一种类似于潮牌的气质。在 1.8 的竞技场框架下，其实能折腾的东西并不算多，无非就是计分板、地图建筑、击退手感这些有限的调整空间，再加上围绕服务器逐渐形成的社区文化。但即便如此，不同服务器依然能做出完全不同的味道。&lt;/p&gt;
+&lt;p&gt;即使是在一个设计空间相当有限、核心规则已经很成熟的领域，这些细微的差异叠加在一起，依然能构成高度辨识度的产品体验。&lt;/p&gt;
+&lt;p&gt;我非常喜欢这种具有作者辨识度的创作。玩家不一定需要知道作品是谁做的，但我希望他们能够从实际体验中感受到，作品背后存在着一个具体的人，或者一群拥有具体审美、偏好和判断标准的人。&lt;/p&gt;
+&lt;p&gt;现在回过头来看，自己小时候和现在真正喜欢的可能一直都是同一件事情。只不过当时能够使用的创作工具比较有限，而编程恰好是其中最有价值的一个，于是误以为自己最喜欢的东西就是编程。&lt;/p&gt;
+&lt;h2 id=&quot;part-02-li-xiang-zhu-yi-chuang-ye-yu-jing-ying&quot;&gt;Part 02. 理想主义、创业与经营&lt;/h2&gt;
+&lt;p&gt;距离自己大一时为了去一家 Startup，从一个不知道读来干什么的垃圾学校休学、折腾了一圈后彻底辍学，也已经过去两三年了。后来自己也退出了那个团队。&lt;/p&gt;
+&lt;p&gt;如果单纯从结果来看，那段经历显然算不上成功。不过现在回过头来看，我还是挺庆幸自己经历过这些事情。如果没有亲身经历过，我可能至今还会对创业、理想主义，以及这种小团队一起折腾作品的叙事抱有一些过于浪漫的想象。&lt;/p&gt;
+&lt;p&gt;一群志同道合的人聚在一起，不受传统商业逻辑的约束，凭借对作品的热爱和对某种理想的坚持，最终做出一个足以证明自己的作品。这是一种很吸引人的叙事，我以前也确实非常喜欢。但真正进入这样的组织之后，才发现创作上的理想主义与组织经营上的现实主义之间，存在着相当复杂的关系。&lt;/p&gt;
+&lt;p&gt;其实那家 Startup 对我个人来说确实非常非常好。在经济上，他们已经想尽办法给了我们力所能及的更好待遇，最后也给了我一个很体面的退出方式，并不是不想对大家负责。只是身处其中，还是能明显感受到理想与现实之间的某种张力：团队会花大量时间讨论如何做出真正好的作品，如何与市面上那些平庸的商业作品划清界限，有时在尚未建立稳定现金流的情况下，也很容易去否定那些已经在商业上取得成功的创作者。但另一边，受限于整体的客观情况和阶段，组织能够提供的回报与空间，放在现实生活里来看，还是远远不够的。&lt;/p&gt;
+&lt;p&gt;我并不反对理想主义。一个人愿意拿出自己人生中的几年去追求某种理想，本身是一件值得尊重的事情。但回到现实里，每个人都需要生存，需要认真考虑自己未来几年的发展；对我自己而言，我也希望能够去撬动更大的杠杆。每个人所拥有的资源、能够承担的风险，以及对人生的预期都不一样。很多时候谈不上谁对谁错，只是当现实的约束摆在眼前时，并不是每个人都有条件一直停留在同一个叙事里。&lt;/p&gt;
+&lt;p&gt;这几年在游戏行业做了一些事情之后，也逐渐意识到，经营一家公司的复杂程度可能远远超出了许多创作者最初的想象。除了产品本身，还需要考虑市场需求、现金流、资源分配、组织效率、人才招聘，以及如何在很长一段时间无法获得确定性回报的情况下，维持整个组织的正常运转。这些事情并不比创作一个优秀的作品容易，而且很多时候，它们恰恰是优秀作品得以诞生的前提。&lt;/p&gt;
+&lt;p&gt;我现在也越来越在意一个决策背后的 Opportunity Cost。数个月到数年的研发周期意味着实际的资金支出，意味着参与其中的人付出了不可逆的人生时间，也意味着组织主动放弃了其他可能存在的机会。因此，对一个产品负责，并不只是尽可能提高它的完成度，也包括对它的商业可行性、研发成本和最终结果负责。&lt;/p&gt;
+&lt;p&gt;很多时候，能够判断什么不值得做，与能够把一件事情做好同样重要。&lt;/p&gt;
+&lt;p&gt;我也越来越觉得，一个人在某个专业领域内拥有很强的能力，并不意味着跨出这个领域之后依然拥有同等质量的判断。优秀的工程师未必是优秀的产品经理，优秀的游戏制作人也未必是优秀的经营者。工程能力、产品判断、资源配置和组织经营是完全不同的能力，任何一个环节出问题，都可能让其他环节的努力失去意义。&lt;/p&gt;
+&lt;p&gt;承认这种差异，并愿意让真正理解相关问题的人参与决策，可能比试图在所有事情上证明自己正确更加重要。&lt;/p&gt;
+&lt;p&gt;当然，我自己也没有取得什么了不起的商业成绩，更没有足够的经验去评价所有创业者的选择。很多问题可能只有真正身处那个位置才能理解。但至少如果未来有一天自己拥有了一家公司，我希望它首先是一家能够稳健运转的公司：能够为欣赏的人提供体面的待遇和成长空间，而不只是描绘一个美好的未来；让团队从创造的价值中获得与贡献相匹配的回报，而不必长期依靠情怀维持运转。&lt;/p&gt;
+&lt;p&gt;至于那些伟大的理想，我希望我们能够先创造出实现它们的条件。&lt;/p&gt;
+&lt;h2 id=&quot;part-03-zuo-pin-zhi-liang-shi-chang-yu-shang-ye-cheng-gong&quot;&gt;Part 03. 作品质量、市场与商业成功&lt;/h2&gt;
+&lt;p&gt;今年花了很多时间思考一个问题：一个优秀的作品究竟是如何取得成功的？&lt;/p&gt;
+&lt;p&gt;如果《进击的巨人》是在 2026 年开始连载的，它还会像今天一样成功吗？如果《光与影：33号远征队》是在 2014 或者 2016 年推出的，它是否会获得更大的商业成功？如果 Minecraft 不是诞生于十几年前，而是在今天才被创造出来，它还会成为这个世界上最成功的游戏之一吗？&lt;/p&gt;
+&lt;p&gt;我并不怀疑这些作品本身的优秀。只是越来越好奇，作品质量、时代背景、市场需求、传播环境以及创作者所拥有的资源，究竟分别在成功这件事情里占据了多少权重。&lt;/p&gt;
+&lt;p&gt;我们习惯于从已经成功的作品中寻找原因，分析它们的设计有多么精妙、世界观有多么完整，却很少有机会研究那些同样精致、同样投入了大量心血，却没有获得任何商业成功的作品 —— 因为它们甚至没有进入我们的视野。&lt;/p&gt;
+&lt;p&gt;与此同时，成功本身也会反过来塑造人们对作品价值的认知：庞大的社区、二创和一代人的集体记忆，让作品获得了远远超出其本身的文化价值。这些价值究竟有多少来自最初的创作，又有多少来自后来的成功，其实很难区分。&lt;/p&gt;
+&lt;h3 id=&quot;quality-commercial-success&quot;&gt;Quality &amp;amp; Commercial Success&lt;/h3&gt;
+&lt;p&gt;先叠个甲：如果你觉得我下面说的话有问题，那么你是对的，我是一个傻逼。&lt;/p&gt;
+&lt;p&gt;假设一个独立开发者与一家大型科技公司分别开发了两款面向相同需求的软件产品。独立开发者花费了大量时间打磨 UI/UX，拥有更加合理的信息架构、更加一致的交互设计，以及更加优雅的代码实现。相比之下，大公司的产品存在许多肉眼可见的设计缺陷，部分交互甚至相当粗糙，内部的工程实现也未必足够优秀。&lt;/p&gt;
+&lt;p&gt;然而，最终获得大量用户、形成广泛传播并取得商业成功的，恰恰是后者。&lt;/p&gt;
+&lt;p&gt;作为那个独立开发者，产生挫败感甚至怨言都很正常。但如果最终只能用「用户不懂产品」「大厂做出来的东西明明很烂」「这个世界不尊重优秀创作者」来解释这个结果，对自身发展并没有太大价值。&lt;/p&gt;
+&lt;p&gt;从工程师或设计师的视角来看，代码质量、架构合理性、视觉一致性与交互效率自然是核心指标。但对于最终用户而言，他们更关心的往往是：产品能不能解决自己的问题，能否与现有工作流兼容，迁移成本有多高，或者身边用它的人够不够多。&lt;/p&gt;
+&lt;p&gt;甚至他们根本不知道另一款更优秀的产品存在。&lt;/p&gt;
+&lt;p&gt;Distribution、品牌认知、既有用户规模、生态整合、定价策略以及进入市场的时机，都会直接左右最终结果。&lt;/p&gt;
+&lt;p&gt;一款产品在某些维度上更加优秀，并不能直接推导出它在商业上理应获得更大的成功。&lt;/p&gt;
+&lt;p&gt;创作者很容易把自身擅长的能力，当成评价整个产品的主要标准，从而高估工程质量、视觉设计或艺术表达在消费者决策中的权重。&lt;/p&gt;
+&lt;p&gt;这些能力当然很有价值，但它们并不构成对商业成功的优先索取权。市场也没有义务按照创作者的自我评价来分配回报。&lt;/p&gt;
+&lt;p&gt;所以如果一款自己完全无法理解的产品取得了巨大的商业成功，我现在反而会觉得，这可能暴露了自己在某些方面的认知盲区。它可能发现了我没有意识到的需求，可能通过没考虑过的渠道触达了用户，也可能只是靠已有生态降低了使用成本。哪怕它的成功主要来自大公司的资源优势，理解这种优势是如何转化为市场优势的，本身也值得研究。独立开发者未必能在相同维度上和大公司竞争，但至少应该看清自己参与的究竟是一场什么竞争，以及哪些维度上还存在属于自己的机会。&lt;/p&gt;
+&lt;p&gt;市场竞争当然不是绝对公平的，商业上成功的产品也完全可能存在严重的设计缺陷。但如果目标是商业成功，用自身审美去否定市场已经发生的结果，通常不是什么有效策略。&lt;/p&gt;
+&lt;p&gt;有时候可能真的只是自己没有搞懂。&lt;/p&gt;
+&lt;p&gt;评价一个作品是否优秀，与解释一个作品为什么能够成功，是两个不同的问题。前者允许我们保留自己的审美与专业判断，后者则要求我们尽可能理解真实发生的事情。&lt;/p&gt;
+&lt;p&gt;我希望自己能够同时拥有这两种能力，而不是让其中一种成为拒绝理解另一种的理由。&lt;/p&gt;
+&lt;h3 id=&quot;scarcity&quot;&gt;Scarcity&lt;/h3&gt;
+&lt;p&gt;每个时代都有属于自己的稀缺性。十几年前，能够将一个想法完整地实现出来，可能本身就是一种竞争优势；几年前，优秀的技术能力、美术资源和研发效率，依然能构成有效的护城河。但随着工具发展、行业成熟和供给增长，许多曾经稀缺的能力最终都会沉淀为行业的基础设施。十年前足以拉开差距的东西，放在今天可能只是用户对同类产品的最低预期。&lt;/p&gt;
+&lt;p&gt;当越来越多的人具备制作高完成度作品的能力，内容生产成本不断下降，而用户的注意力并没有明显增加时，真正稀缺的究竟是什么？&lt;/p&gt;
+&lt;p&gt;可能是对尚未被满足的需求的理解，可能是获取注意力的能力，可能是独特的审美表达，也可能是对某个特定市场的长期积累，以及将这些因素以合适的方式复合起来的能力。&lt;/p&gt;
+&lt;p&gt;我目前还没有一个特别明确的答案。&lt;/p&gt;
+&lt;p&gt;这也是为什么我对那些试图从成功作品中提炼通用公式的分析，越来越持有保留态度。市场环境本身就是一个不断变化的变量，一个作品最初成功的原因，未必能帮它在今天被复现，也未必是它长期维持优势的原因。比起单纯拆解成功作品长什么样，理解当下究竟缺少什么、哪些需求依然没有被满足，可能更加重要。&lt;/p&gt;
+&lt;h3 id=&quot;taste-market-demand&quot;&gt;Taste &amp;amp; Market Demand&lt;/h3&gt;
+&lt;p&gt;今年在游戏行业的一些实践，让我对这些问题有了更加直观的感受。有时候，一个投入大量研发资源、设计体系完整且完成度很高的产品，并没有获得预期的市场反馈；反倒是一些机制非常简单、从传统游戏设计视角来看甚至不那么精致的产品，跑出了非常优秀的用户留存和商业化表现。&lt;/p&gt;
+&lt;p&gt;现在也会花不少时间研究 Roblox 榜单上的热门游戏，比如说 Incremental Game 这种以持续成长、资源积累和数值反馈为核心的类型。老实说，这类游戏我自己往往只是玩一会儿，很难像它们的重度玩家一样真正沉浸其中。但即便如此，我依然觉得自己必须去理解它们。&lt;/p&gt;
+&lt;p&gt;从传统游戏开发者的视角来看，这些作品未必有多少艺术性，美术完成度和玩法深度也未必突出。但真正拆开来看，它们在降低理解成本、建立短期目标、提供正反馈，以及让特定年龄段的玩家深度沉迷这几件事上，做得极其扎实。能在一个竞争如此激烈的市场里跑出来，从来都不是一件简单的事，这类产品有时候甚至比许多制作精良的游戏更清楚目标用户想要什么。&lt;/p&gt;
+&lt;p&gt;玩家没有义务因为你投入了更多研发时间，就给予更多关注，也没有义务因为你拥有更高的审美追求，就认可你的作品更有价值。绝大多数人只是在有限的娱乐时间里寻找快乐。大学生喜欢玩《塞尔达》《黑神话》《影之刃零》这样称得上艺术品的作品，这当然很好；中年女性在地铁通勤间隙里玩两把三消，这两种获取娱乐的权利，本质上是完全平等的，不存在谁高谁低。&lt;/p&gt;
+&lt;p&gt;快乐的话，我觉得还是前者，它的内涵可能更深，它毕竟是一个艺术品嘛。&lt;/p&gt;
+&lt;p&gt;某种程度上，游戏行业的魅力之一就在于它的包容性。不同的人有各自喜欢的类型，创作者也可以在某个垂直的细分领域里做自己擅长的东西。现实里当然还有很多悬而未决的阻力：比如 AI 带来的抄袭与版权争议，短视频不断侵占娱乐时间，以及版号之类的门槛限制，短期内大概都不会有完美解法。不过观察久了，反而会觉得每个阶段都有每个阶段的麻烦，整体看下来，其实也还行吧。&lt;/p&gt;
+&lt;p&gt;当然，获取娱乐的权利平等，并不意味着制造沉迷的手段也完全一样。关于沉迷机制和商业化套路的讨论早就老生常谈了，但回到现实中，人总得先活下去。干这行的人里，大概有不少人都想做出真正意义上自己认可的好作品，也想要像 3A 游戏那样一发售大家都在讨论的知名度（虽然把「3A」本身当作评价维度其实非常狭义）。只是很多时候能力和资源有限，把一款游戏做出来并卖出去本身就极其困难。很多商业形态之所以跑通，背后都有具体的现实约束，从行业运转的角度来看，某种程度上也是存在即合理。&lt;/p&gt;
+&lt;p&gt;说到最后，这件事很像一个「勇者变恶龙」的故事。同样是在商业世界里摸爬滚打、面对生存和变现，你一开始是想作为一个勇者走下去，还是从一开始就打算变成一条恶龙，这两种心态完全不一样。前者或许会在现实限制下做出阶段性妥协，但心里依然保留对创作本身的敬意；后者则是从出发点就彻底放弃了这件事。外人从结果上未必能一眼分辨，但对创作者自己而言，这决定了走完很长一段路之后，还记不记得当初为什么出发。&lt;/p&gt;
+&lt;p&gt;很多眼高手低的人容易陷入一种错觉：好像想做一个很牛逼的独立游戏、坚持某种艺术性，就必须对商业爆款嗤之以鼻。但我觉得完全不是这样。个人审美与需求判断本就是两种不同的能力，如果审美最终演变成了对市场和其他消费者的傲慢，反而会限制一个创作者能够理解的世界。&lt;/p&gt;
+&lt;p&gt;在如今这个时代，一种很核心的心态就是去接受自己不喜欢的事物，搞清楚它们究竟为什么会在某个维度上火起来。&lt;/p&gt;
+&lt;p&gt;理解市场与坚持个人表达并不必然冲突。我希望自己既能理解一个商业上极其成功、却完全不符合个人审美的产品，也能理解为什么有人愿意花几年时间，去创作一个可能永远无法收回成本的作品。&lt;/p&gt;
+&lt;p&gt;能同时保有这两种能力是我在尝试努力做到的，也是一件很爽的事情。&lt;/p&gt;
+&lt;h2 id=&quot;part-04-ai-sheng-chan-li-yu-chuang-zuo-zhe&quot;&gt;Part 04. AI、生产力与创作者&lt;/h2&gt;
+&lt;p&gt;今年应该是我接触各种 LLM 产品和 Coding Agent 最频繁的一年。试用了大量不同的模型和工具，有时候发现一个新模型居然真的能解决以前很难解决的问题，会兴奋到半夜睡不着觉。&lt;/p&gt;
+&lt;p&gt;作为一个曾经将技术能力视为核心竞争力的人，眼看着许多过去花费大量时间积累的东西，正在以极快的速度降低门槛，这种体验其实挺微妙的。很难说完全没有焦虑，但站在创作的角度上，我又实在很难不为这件事感到开心。&lt;/p&gt;
+&lt;p&gt;这个世界本身就是动态的，是一个变量，而不是常量，很多事情根本没办法提前预估。放在 2020 年或者 2021 年，谁能想到仅仅过了五六年，程序员这个职业会迎来这么大的震荡，甚至某种意义上真正的寒冬。以前遇到裁员，至少公司里实打实的开发任务和代码需求还在那里；但现在有了 Coding Agent，一个人配合 Agent 就能干完过去很多人做好几天的活。&lt;/p&gt;
+&lt;p&gt;虽然不同人用起 Agent 来依然存在差距，而且这种差距很大程度上来自背景知识 —— 在 AI 时代之前写过足够多代码、理解过系统架构、建立起了自己关于 Computer Science 和 Software Engineering 的世界观的人，面对复杂问题确实踩坑更少、效率更高，甚至连 Token 都能省下不少。但把视角拉远来看，这些个体层面的优势并不会改变整体趋势：Agent 终究会彻底颠覆编程这件事本身，也会彻底改写一直以来程序员的供需关系。&lt;/p&gt;
+&lt;p&gt;面对这种变化，个人能做的、最有价值的，还是保持敏锐，先真正理解眼前正在发生的事情，再随时调整自己的位置。&lt;/p&gt;
+&lt;p&gt;从创作的角度来看，AI 带来的改变同样很直接。过去脑子里有十个想法，可能只有一个能被真正实现，剩下的九个往往因为缺乏时间、专业能力或验证成本太高，连被检验是否成立的机会都没有。&lt;/p&gt;
+&lt;p&gt;今年我尝试过在一两周内，借助 AI 完成一些过去需要更多人力和时间才能实现的游戏 Demo。虽然 UI 可能是 AI 随便糊的，很多地方也只是刚好能跑起来，但至少能以很低的成本获得真实体验，判断一个想法是否值得继续投入。&lt;/p&gt;
+&lt;p&gt;我认为 AI 对创作者最重要的价值之一，就是降低了探索的成本。它和单纯的研发效率提升有所区别：效率提升是用更少时间完成既定项目，而探索成本下降意味着过去根本不会进入研发阶段的想法，现在也有机会被实现和验证。当一个团队能以过去做一个 Prototype 的成本去试探多个方向时，它获得的不只是更快的产出，更是更好的决策依据。&lt;/p&gt;
+&lt;p&gt;当然，牛逼的人和团队也会用牛逼的工具做出更牛逼的东西。AI 可以让普通人做出一个基本可玩的 60 分作品，也可以让顶尖创作者更快做出 90 分甚至 150 分的作品。生产力提升不会消除竞争，甚至会让竞争更激烈。&lt;/p&gt;
+&lt;p&gt;但我并不认同一种观点：当顶尖创作者拥有越来越强的生产力之后，普通人就失去了创作的价值。这种说法隐含了一个假设 —— 所有创作者都在同一个市场里按同一套标准竞争，消费者也只会选出其中最优秀的那一个。&lt;/p&gt;
+&lt;p&gt;但现实中的需求并没有那么同质化。&lt;/p&gt;
+&lt;p&gt;这个世界有大量不同的人、不同的审美和不同的需求。不是所有游戏都需要上亿元的研发预算，也不是所有作品都需要成为时代代表作。有人做一款小小的视觉小说，有人开发一个游戏模组，有人花几天做一个简单的小游戏，能让几百个、几千个素不相识的人获得快乐，甚至借此维持生活，我觉得这已经是一件很了不起的事情。&lt;/p&gt;
+&lt;p&gt;许多过去因为市场规模太小、无法覆盖研发成本而被搁置的真实需求，在 AI 降低生产门槛之后，反而有了被满足的可能。相比于单纯提高大型组织的生产效率，我更期待 AI 能让这个世界出现更多独立创作者、小型团队，以及原本没有机会诞生的作品。&lt;/p&gt;
+&lt;p&gt;当然，生产工具的普及并不必然意味着财富分配会变得更加均衡。生产能力的去中心化，与商业资源、分发渠道和市场收益的去中心化，是几个不同的问题。未来究竟会出现大量能够独立生存的小型组织，还是价值进一步向少数拥有资源优势的大型公司集中，目前似乎还很难得出结论。&lt;/p&gt;
+&lt;p&gt;如果一种极其先进的技术最终只是让极少数人拥有更惊人的财富，而绝大多数人需要为维持原本的生活付出更大努力，那并不是一个令人向往的未来。&lt;/p&gt;
+&lt;p&gt;不过这些问题也不会因为我有一些看法就得到解决。对于现在的自己而言，能做的还是尽可能理解这些工具，享受它们带来的创作自由，继续做一些觉得有意思的东西。&lt;/p&gt;
+&lt;p&gt;至于未来程序员这个职业究竟会变成什么样子，反而没有以前那么关心了。&lt;/p&gt;
+&lt;h2 id=&quot;part-05-guan-yu-shi-su-yi-yi-shang-de-cheng-gong&quot;&gt;Part 05. 关于世俗意义上的成功&lt;/h2&gt;
+&lt;p&gt;我非常希望能够取得世俗意义上的成功，而且这种欲望似乎并没有随着年龄的增长而减弱。我想赚很多钱，拥有更多的资源，认识更多有意思的人，去不同的地方生活，也希望未来能够做出一些真正具有影响力的作品。看到别人取得很大的商业成功，我也会羡慕；看到一些年龄和自己差不多的人已经做出了非常优秀的东西，有时候也会着急。&lt;/p&gt;
+&lt;p&gt;以前可能会觉得，这些欲望与纯粹的创作者形象存在冲突，好像真正热爱创作就不该过分关注商业价值，拥有理想就该愿意为此承受现实代价。&lt;/p&gt;
+&lt;p&gt;但我现在越来越理解财富对于个人自由和创作自由的意义。&lt;/p&gt;
+&lt;p&gt;它带来的是对自身时间和资源更大的支配权。&lt;/p&gt;
+&lt;p&gt;我希望未来的自己在遇到一个非常感兴趣的项目时，有足够的资源参与其中；遇到欣赏的人时，有能力提供合适的机会；想做一个可能完全不赚钱的作品时，也真正承担得起；甚至只是单纯想换个地方生活、花几个月了解一个完全陌生的领域，也不必因为经济限制而放弃。拥有更多资源不一定保证幸福，但至少能减少外部条件的束缚，让人有机会按自己的意愿分配有限的人生时间。&lt;/p&gt;
+&lt;p&gt;这也是为什么我越来越能够理解游戏科学这类公司的发展路径。相比于在几乎一无所有的情况下，凭借对理想的极端坚持去实现一次逆天改命，我更认可先积累行业经验、资源和财富，建立持续创造商业价值的能力，再去追求那些真正想完成的作品。&lt;/p&gt;
+&lt;p&gt;从商业上取得成功与创作优秀作品可以是两个相对独立的目标，前者能为后者提供更长的探索周期和更大的失败容忍度。即使最终依然未必能做出伟大的作品，至少失败的代价能更多由自己承担，而不必转嫁给信任自己的人 —— 能够承担失败，本身就是一种很重要的自由。&lt;/p&gt;
+&lt;p&gt;今年和 GPT 5.6 Sol 聊天的时候，有一段话我一直挺喜欢的：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;你可以选择更大的世界，也可以选择更安稳的生活。但不要骗自己。不要把恐惧包装成淡泊，也不要把野心包装成真理。人生没有统一评分标准，重要的是你知道自己在用什么代价换什么东西。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;每个时代都有自己的成功叙事，但职业成就、财富、影响力与幸福之间并不存在自动兑换的关系。承认自己想要世俗成功，不代表要把野心包装成唯一真理；选择安稳的生活，也不需要假装看淡了一切。想清楚自己在用什么代价换什么东西，就已经足够了。&lt;/p&gt;
+&lt;p&gt;与此同时，我也依然非常向往世俗成功以外的快乐。一首喜欢的歌，一部印象深刻的作品，或者只是和朋友一起度过的一个普通的晚上。这些东西本身就很爽，不需要社会认可或经济回报来证明它们的意义。&lt;/p&gt;
+&lt;p&gt;只是对我个人而言，这些快乐并不能替代我对商业成功、财富和影响力的追求。&lt;/p&gt;
+&lt;p&gt;我不认为自己需要在这两者之间做选择，也不希望将其中一种解释成另一种的替代品。&lt;/p&gt;
+&lt;p&gt;创作是一件很快乐的事情，赚钱同样可以是一件很快乐的事情。&lt;/p&gt;
+&lt;h2 id=&quot;part-06-sheng-huo-yi-ji-shang-wei-que-ding-de-wei-lai&quot;&gt;Part 06. 生活以及尚未确定的未来&lt;/h2&gt;
+&lt;p&gt;以前可能会不太理解，一个人为什么会从事自己并不喜欢的工作，作为程序员为什么对技术没有任何追求，为什么能够几十年如一日地做着重复的事情，甚至会下意识地以自己的兴趣和价值判断去评价其他人的生活。&lt;/p&gt;
+&lt;p&gt;说得粗糙一点，就像我之前多少也抱有一种计算机笔电男大嘉豪的感觉。&lt;/p&gt;
+&lt;p&gt;但每个人的家庭条件、社会资源、成长环境和所处时代都不一样，对幸福的理解自然不同。有人想成为优秀的工程师，有人想经营一家自己的餐厅，有人只是想要一份稳定工作、每天按时下班回家和家人吃饭，也有人没什么宏大目标，只希望每天过得开心一点。&lt;/p&gt;
+&lt;p&gt;比起执着于某个固定的职业身份，或者用一套静态标准去丈量自己和他人，在不断变化的环境里找到自己的位置、过好自己的人生，本身就不容易。大家都在以不同的方式参与社会生产。&lt;/p&gt;
+&lt;p&gt;也正是因为不同的人在不同的位置上承担着不同的职责，很多复杂的事情才得以运转。比如在做游戏的时候，研发团队不可能把所有环节都揽在自己手里，于是才有了 Publisher，以及本地化、QA 测试、法务合规、买量投放、外包美术工作室等专业机构，去解决那些我们自己做不到的事。放到日常里也是一样，从医生、律师，到物流调度、水电维修，再到把一家小馆子经营好的人，这个世界本来就是靠不同的人各自守好自己的位置，一起撑起来的。&lt;/p&gt;
+&lt;p&gt;今年也线下见了几个朋友。平时大家在网上各忙各的，真正坐在一起吃顿饭、聊聊天，发现大家其实都在各自的轨道上往前走，而且过得越来越不错。这种感觉挺踏实的，我还是打心底里希望身边的朋友们都能活得更好。&lt;/p&gt;
+&lt;p&gt;加上长期远程办公，很多时候根本分不清自己是在生活还是在工作。体验新游戏会下意识分析用户行为和商业化，用新软件会琢磨交互和商业模式，看到有意思的东西第一反应也是自己能不能做一个类似的。但结合这段时间的体验，我觉得过日子还是要保留一点真正属于自己的清净空间。&lt;/p&gt;
+&lt;p&gt;今年开始自己做饭之后，对这件事的感受变得特别明显。研究什么蔬菜比较耐放、如何高效买菜、鸡腿怎么才能煎熟，以及为什么自己做的番茄炒蛋和想象中不太一样，这些普通的生活问题其实挺有意思。只是安静地站在厨房里切菜、做饭，本身就能产生一种很舒服的心流。偶尔把做的菜拍下来发给别人听评价，某种程度上好像和完成一个作品后观察用户反馈也没太大区别。&lt;/p&gt;
+&lt;p&gt;只不过这次的作品是一盘菜。&lt;/p&gt;
+&lt;figure&gt;
+&lt;div class=&quot;figure-grid&quot;&gt;
+&lt;img src=&quot;fig05_cooking_1.jpg&quot; alt=&quot;Figure 06. Some questionable attempts at cooking with misoryan and ice cream (1).&quot; width=&quot;1200&quot; height=&quot;899&quot; loading=&quot;lazy&quot;&gt;
+&lt;img src=&quot;fig05_cooking_2.jpg&quot; alt=&quot;Figure 06. Some questionable attempts at cooking with misoryan and ice cream (2).&quot; width=&quot;1200&quot; height=&quot;823&quot; loading=&quot;lazy&quot;&gt;
+&lt;/div&gt;
+&lt;figcaption&gt;Figure 06. Some questionable attempts at cooking (with misoryan and ice cream).&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;也依然喜欢看动画、听音乐，和朋友讨论一些没有任何实际意义的东西。偶尔会因为禅院真希实在太帅了而产生一些强烈的感慨，也会盯着一个很喜欢的 PV 翻来覆去看好几遍。&lt;/p&gt;
+&lt;p&gt;虽然很享受工作与兴趣高度重合的状态，但也希望未来能一直保留一些完全不需要服务于长期目标的兴趣 —— 只是听歌、看动画、和朋友吃饭，没学到新东西，也没创造什么价值，只是很开心。&lt;/p&gt;
+&lt;p&gt;我觉得这就足够了。&lt;/p&gt;
+&lt;p&gt;至于未来，目前依然没有一个特别明确的答案。有时候想继续做游戏，有时候想尝试其他领域的产品，也会对 AI Agent 相关的业务产生很大兴趣。想过继续读书，也想过去其他国家生活一段时间，体验完全不同的社会环境。说不定几年之后，自己会从事一个现在完全没有考虑过的行业。&lt;/p&gt;
+&lt;p&gt;我觉得这些可能性都可以接受。&lt;/p&gt;
+&lt;p&gt;相比于现在就确定这辈子要成为什么样的人，我更希望继续积累实际经验，认识不同的人，了解不同的行业，尝试没做过的事情，而不是过早为人生画好确定方向，再为了维持它的正确性去拒绝其他可能。&lt;/p&gt;
+&lt;p&gt;当然，这不意味着我能完全从容地面对未来。我依然会因为没取得预期成绩而焦虑，也依然希望能更快地积累财富、拿到结果。有时候觉得自己还很年轻可以慢慢来，有时候又觉得时间过得实在太快了。&lt;/p&gt;
+&lt;p&gt;不过回过头看，过去几年的许多变化恰恰来自不在计划之中的事情 —— 离开学校、经历一次失败的创业、开始琢磨商业和产品设计。这些事发生时未必都开心，但最后共同塑造了现在的自己。&lt;/p&gt;
+&lt;p&gt;有时候把视角从日常里抽离出来，拉到足够远的地方看，很多焦虑其实挺容易想开的。&lt;/p&gt;
+&lt;p&gt;如果把生命拆解开来看，我们的诞生本质上就是一连串荒诞到近乎超现实的概率叠加。往近了说，祖父母在大跃进那个时间里，没有在河南的饥荒中饿死；再往前推，不知道多少代先人没有倒在某场旱灾、某次瘟疫或者某场无名战争的流弹之下；如果把时间线拉到更遥远的尺度，从祖先从树上走下来，到原始海洋里第一颗偶然复制自己的分子，再到宇宙深处无数尘埃在引力下坍缩、燃烧、冷却 —— 只要这漫长链条里的任何一个节点发生了一丝偏移，此刻坐在这里敲下这些文字的「我」，就根本不会存在。&lt;/p&gt;
+&lt;p&gt;从某种意义上说，能够以一个具象的生命体降临在这个世界上，本身就是一件近乎超自然的奇迹。哪怕我们所处的现实真的只是某个高维文明运行的庞大模拟，哪怕意识只是浩瀚虚无里一段短暂亮起又注定熄灭的信号，能够真切地感知到风、声音、味道、情绪，能够在这个时空里拥有一段属于自己的体验，每一天其实都挺不可思议的。&lt;/p&gt;
+&lt;p&gt;放在足够长的时间尺度里，一百年后，现在活着的人大概都已经不在了。除了极少数真正改写历史走向的人，绝大多数人 —— 包括我自己 —— 所做的工作、经历的起伏，在漫长的时间里其实掀不起什么波澜，大概只是一个不起眼的点，甚至连一个句号都算不上。&lt;/p&gt;
+&lt;p&gt;但恰恰是想明白这一点之后，反而让我对生活生出了一种很踏实的积极和乐观。既然本来就没有什么必须背负的宏大宿命，既然来到这里本身就已经是中了头奖，那好像也没有什么理由不对身边的一切抱有善意和热情。&lt;/p&gt;
+&lt;p&gt;活在这个世界上，没有什么大病大难，能够做着自己喜欢的事情顺便赚到钱，还能遇到相爱的人、有可以一辈子互相陪伴着走下去的人 —— 把这些放在一起看，其实已经是一个非常非常好的状态了，甚至觉得已经不需要再向这个世界多奢求什么东西。&lt;/p&gt;
+&lt;p&gt;能够存在在这里，本身就已经非常值得感激了。&lt;/p&gt;
+&lt;p&gt;希望接下来的几年，自己依然能够对这个世界保持足够的好奇心。能够理解自己不喜欢的东西，能够欣赏自己做不出来的作品，能够承认自己判断上的错误，也能够在看到一些有意思的东西时，依然产生「我操，这个我也想做一个」的冲动。&lt;/p&gt;
+&lt;p&gt;希望自己能够赚到很多钱，做出一些很牛逼的东西，认识很多很牛逼的人，也能够拥有足够的时间和精力去体验其他人做出来的很牛逼的东西。&lt;/p&gt;
+&lt;p&gt;希望身边的朋友们都能活得越来越好。&lt;/p&gt;
+&lt;p&gt;希望自己有一天真的拥有了足够的资源之后，还记得自己最开始为什么想要拥有这些东西。&lt;/p&gt;
+&lt;p&gt;希望自己不会因为追求某种成功，就逐渐变成一个无趣的人。&lt;/p&gt;
+&lt;p&gt;当然，现在也远没有到一个可以总结人生经验的年纪。说不定 2030 年再回过头来看这篇东西，会觉得 2026 年的自己在很多问题上都相当幼稚，会对里面的某些观点产生完全相反的看法，甚至想把这篇文章删掉。&lt;/p&gt;
+&lt;p&gt;不过如果真的发生了这样的事情，应该也意味着自己在接下来的几年里又经历了很多有意思的事情。到时候能清清楚楚地对照一下当年是怎么想的，也挺好的。&lt;/p&gt;
+&lt;p&gt;今年最喜欢的动漫是尼古喵喵，请多指教。&lt;/p&gt;
+&lt;figure&gt;
+&lt;img src=&quot;ending_next_year.jpg&quot; alt=&quot;明年会是很好的一年&quot; width=&quot;1280&quot; height=&quot;720&quot; loading=&quot;lazy&quot;&gt;
+&lt;/figure&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="zh-cn">
+        <title>[译] 简要介绍 Liquid Types</title>
+        <published>2024-06-02T00:00:00+00:00</published>
+        <updated>2024-06-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://kirraobj.github.io/a-gentle-introduction-to-liquid-types/"/>
+        <id>https://kirraobj.github.io/a-gentle-introduction-to-liquid-types/</id>
+        
+        <content type="html" xml:base="https://kirraobj.github.io/a-gentle-introduction-to-liquid-types/">&lt;blockquote&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://goto.ucsd.edu/~ucsdpl-blog/liquidtypes/2015/09/19/liquid-types/&quot;&gt;原文&lt;/a&gt;由 UCSD The Programming Systems Group 发表。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;类型系统已成功用于编译时期捕捉到潜在的错误，比如我们无法用 Boolean 除以 Int。然而，即使是没有类型错误的程序也可能出错，比如将 Int 除以零通常会抛出一个运行时异常。&lt;/p&gt;
+&lt;p&gt;Liquid Types 通过引入逻辑谓词（Logical Predicates）扩展现有的类型系统，使我们能够指定并自动验证代码的语义属性（Semantic Properties）。&lt;/p&gt;
+&lt;h1 id=&quot;jie-gou-vs-yu-yi-shu-xing&quot;&gt;结构 vs. 语义属性&lt;/h1&gt;
+&lt;p&gt;大多数类型系统依赖于其值的结构进行推理。Int 和 Boolean 具有不同的结构，通常在内部表示方式上有所不同，并且可以使用不同的操作集：即 Int 可以进行除法运算，而 Boolean 可以进行合取运算（Conjuncted）。&lt;/p&gt;
+&lt;p&gt;结构之外，值还具有语义属性。Liquid Types 通过逻辑谓词扩展了现有的类型系统，使我们能够指定值的语义属性。例如，Int 类型可以通过逻辑谓词来描述非零的整数：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;{v : Int | v /= 0}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;或者用来描述自然数（Natural Numbers）：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;{v : Int | v &amp;gt;= 0}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;由于 Liquid Types 能够描述值的语义，使我们可以静态地捕捉语义类型错误，例如上面阐述的除零案例。&lt;/p&gt;
+&lt;h1 id=&quot;tong-guo-lei-xing-gui-fan-fang-zhi-chu-ling-cuo-wu&quot;&gt;通过类型规范防止除零错误&lt;/h1&gt;
+&lt;p&gt;一个除法操作符的类型签名，给定两个 Int，得到另一个 Int。&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;div :: Int -&amp;gt; Int -&amp;gt; Int
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;该类型签名有效地规定了操作符的结构。如果我们的程序可以编译，所有传给 &lt;code&gt;div&lt;/code&gt; 的参数都是 Int，而不可能是 Boolean。&lt;/p&gt;
+&lt;p&gt;使用 Liquid Types，我们可以精炼（Refine）类型签名来描述操作符的语义属性，特别是除数不应该为零。&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;div :: Int -&amp;gt; {v : Int | v /= 0} -&amp;gt; Int
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;上述类型为 &lt;code&gt;div&lt;/code&gt; 操作符进行了规范。如果程序通过了上述类型检查，编译器在编译时就会验证 &lt;code&gt;div&lt;/code&gt; 的第二个参数是否不同于零，从而防止除零运行时异常。接下来我们看看这个验证是如何进行的。&lt;/p&gt;
+&lt;h1 id=&quot;gui-fan-yan-zheng&quot;&gt;规范验证&lt;/h1&gt;
+&lt;p&gt;验证是给定代码和一些规范（这里是以类型签名的形式）的过程，决定代码是否满足这些规范。&lt;/p&gt;
+&lt;p&gt;考虑 &lt;code&gt;div&lt;/code&gt; 操作符的三种求值情况：&lt;code&gt;good&lt;/code&gt;、&lt;code&gt;bad&lt;/code&gt; 和 &lt;code&gt;impr (Imprecise)&lt;/code&gt;：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;good = div 42 one  -- OK
+bad  = div 42 zero -- 类型错误
+impr = div 42 nat  -- 类型错误
+
+one  :: { v : Int | 0 &amp;lt; v  }
+one  = 1
+
+zero :: { v : Int | 0 == v }
+zero = 0
+
+nat  :: { v : Int | 0 &amp;lt;= v }
+nat  = 42
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;验证将决定只有 &lt;code&gt;good&lt;/code&gt; 是正确求值了 &lt;code&gt;div&lt;/code&gt;，过程如下。&lt;/p&gt;
+&lt;p&gt;首先，它触发子类型查询。&lt;code&gt;t1&lt;/code&gt; 是 &lt;code&gt;t2&lt;/code&gt; 的子类型，如果每个具有 &lt;code&gt;t1&lt;/code&gt; 类型的表达式也具有 &lt;code&gt;t2&lt;/code&gt; 类型，则记做 &lt;code&gt;t1 &amp;lt;: t2&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;在我们的例子中，子类型查询将检查在每次求值 &lt;code&gt;div&lt;/code&gt; 时，除数的类型是否是规范中第二个参数的子类型，即 &lt;code&gt;{v : Int | v /= 0}&lt;/code&gt;。例如，&lt;code&gt;good&lt;/code&gt; 将触发以下子类型查询：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;{v : Int | 0 &amp;lt; v} &amp;lt;: {v : Int | 0 /= v}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;然后，通过蕴涵检查（Implication checking）解决子类型查询。如果 &lt;code&gt;p ⟹ q&lt;/code&gt; 则 &lt;code&gt;{v : Int | p } &amp;lt;: {v : Int | q }&lt;/code&gt; 成立，例如：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;{v : Int | 0 &amp;lt; v} &amp;lt;: {v : Int | 0 /= v}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;等价于&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;∀ v. 0 &amp;lt; v ⟹ 0 ≠ v
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;因此 &lt;code&gt;good&lt;/code&gt; 的验证成功，因为 &lt;code&gt;0 &amp;lt; v ⟹ 0 ≠ v&lt;/code&gt;，但 &lt;code&gt;bad&lt;/code&gt; 和 &lt;code&gt;impr&lt;/code&gt; 的验证失败，因为 &lt;code&gt;0 = v ⟹ 0 ≠ v&lt;/code&gt; 和 &lt;code&gt;0 ≤ v ⟹ 0 ≠ v&lt;/code&gt; 都不成立。&lt;/p&gt;
+&lt;p&gt;请注意，类型为你的程序提供了一种抽象。当我们定义 &lt;code&gt;nat&lt;/code&gt; 时，我们将值 42 抽象为一个自然数，即 &lt;code&gt;nat :: {v : Int | 0 &amp;lt;= v}&lt;/code&gt;。这对于 42 来说是一个正确的规范，但不够精确，因为它忽略了 42 不是 0 的信息，因此 42 是一个好的除数。简而言之，我们的分析并不完全，因为它可能会产生并非真正错误的类型错误。好的一面是，我们的分析是可靠的，如果它说 OK，就一定不会违反规范。&lt;/p&gt;
+&lt;h1 id=&quot;yan-shen-yue-du&quot;&gt;延伸阅读&lt;/h1&gt;
+&lt;p&gt;2008 年，Rondon、Kawaguchi 和 Jhala 在 UCSD 的 ProgSys 小组&lt;a rel=&quot;external&quot; href=&quot;https://goto.ucsd.edu/~rjhala/liquid/liquid_types.pdf&quot;&gt;引入了&lt;/a&gt; Liquid Types（Logically Qualified Data Types）。从那时起，它们已被用于规范和验证 ML、C 和 Haskell。&lt;/p&gt;
+&lt;p&gt;Liquid Types 是依值类型（Dependent Types），即类型依赖于任意表达式，类似于我们在 Coq、Agda 等中看到的类型。&lt;/p&gt;
+&lt;p&gt;Liquid Types 是精炼类型（Refinement Types），即在基本类型的基础上，通过逻辑谓词进一步限定的类型。这些逻辑谓词不能是任意的表达式（如依值类型），而是从一个&lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Sublanguage&quot;&gt;子语言&lt;/a&gt; （Sub-Language）中抽取的表达式。精炼类型系统的例子包括 DML、Sage 和 F* 等。&lt;/p&gt;
+&lt;p&gt;Liquid Types 是一种受约束的精炼类型，其中的逻辑谓词来自一个具有可判定性的子语言，即一个可以进行蕴含检查的逻辑语言。例子包括无量词理论，如整数线性算术（Linear Arithmetic over Integers）、数组理论（Theory of Arrays）和集合论（Sets Theory）等。这些理论的一个共同特点是它们允许我们通过算法来确定逻辑表达式的真值，从而实现自动化的类型验证。&lt;/p&gt;
+&lt;p&gt;由于我们使用的约束是具有可判定性的（Decidable），我们可以可靠地使用 SMT-Solvers 来进行蕴含检查。这意味着，类型检查可以简化为蕴含检查，从而使得 Liquid Types 允许可判定性的类型检查和类型推断。&lt;/p&gt;
+&lt;p&gt;另一方面，可判定性的约束在语法上对规范语言产生了限制。使用可判定性逻辑究竟能表示哪些规范，这仍然是一个开放的问题。然而，通过使用抽象（Abstract）或有界精炼类型（Bounded Refinement Types）等技巧，我们可以在仅使用可判定性逻辑的情况下表达复杂的语义属性。&lt;/p&gt;
+&lt;h1 id=&quot;zong-er-yan-zhi&quot;&gt;总而言之&lt;/h1&gt;
+&lt;p&gt;Liquid Types 提供了一种通过受约束的依值类型来规范和自动验证代码语义属性的方法。它们使用一种具有可判定性的逻辑子语言来描述这些约束条件，从而实现了一个高度自动化的类型系统，并且减少了对显式类型注释的需求。&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="zh-cn">
+        <title>[译] 解析，而非验证</title>
+        <published>2024-05-12T00:00:00+00:00</published>
+        <updated>2024-05-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://kirraobj.github.io/alexis-king-parse-don-t-validate/"/>
+        <id>https://kirraobj.github.io/alexis-king-parse-don-t-validate/</id>
+        
+        <content type="html" xml:base="https://kirraobj.github.io/alexis-king-parse-don-t-validate/">&lt;blockquote&gt;
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/&quot;&gt;原文&lt;/a&gt;由 Alexis King 发表。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;一直以来，我都难以简洁明了地向他人解释什么是类型驱动设计（Type-Driven Design）。经常有人问我：「你是怎么想到这种方法的？」我发现我无法给他们一个令人满意的答案。这并不是一时的灵光一现 —— 针对其动机我有一个逐步的推理过程。而不是凭空从哪个地方蹦出来的。然而，我在向他们传达这个过程方面并不太成功。&lt;/p&gt;
+&lt;p&gt;然而，大概一个月前我在 Twitter 上&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/lexi_lambda/status/1182242561655746560&quot;&gt;反思在静态和动态类型语言中解析 JSON 的差异&lt;/a&gt;。最终，我终于找到了我要的东西。现在我有了一个简洁的口号，它概括了类型驱动设计对我来说的意义，更棒的是，它只有三个单词：&lt;/p&gt;
+&lt;p align=&quot;center&quot;&gt;&lt;b&gt;Parse, don’t validate.（解析，而非验证）&lt;/b&gt;&lt;/p&gt;
+&lt;br&gt;
+&lt;h1 id=&quot;lei-xing-qu-dong-she-ji-de-ben-zhi&quot;&gt;类型驱动设计的本质&lt;/h1&gt;
+&lt;p&gt;好吧，我承认：除非你已经了解什么是类型驱动设计，否则这个引人注目的标语对你可能意义不大。幸运的是，这篇博客的剩余部分就是为此而写。我将详细解释我所指的含义 —— 但首先，我们需要引入一些设想。&lt;/p&gt;
+&lt;h2 id=&quot;tan-suo-ke-neng-xing&quot;&gt;探索可能性&lt;/h2&gt;
+&lt;p&gt;静态类型系统的一个美妙之处在于，它们可以使回答诸如「这个函数能被实现么？」这类问题变得可能，有时甚至容易。以一个极端的例子为例，考虑下面 Haskell 代码的类型签名：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;foo :: Integer -&amp;gt; Void
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;能实现 &lt;code&gt;foo&lt;/code&gt; 函数吗？答案是不行，&lt;code&gt;Void&lt;/code&gt; 是一个不包含任何值的类型，因此任何函数都不可能产生类型为 &lt;code&gt;Void&lt;/code&gt; 的值。这个例子可能有点无聊，但如果我们选择一个更现实的例子，这个问题就会变得更加有趣：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;严格来讲，在 Haskell 此处忽略了 Bottom 值。这是一种理论上可以代表任何值的构造。但并非「真实」的值（不同于其他语言中的 &lt;code&gt;null&lt;/code&gt;），它们类似于无限循环或抛出异常的计算。通常我们避免使用它，因此请假设它不存在，这并不影响上述的讨论。但不要仅凭我的话来判断，我推荐阅读 Danielsson 的 《&lt;a rel=&quot;external&quot; href=&quot;https://www.cs.ox.ac.uk/jeremy.gibbons/publications/fast+loose.pdf&quot;&gt;Fast and Loose Reasoning is Morally Correct&lt;/a&gt;》来理解这个问题。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: [a] -&amp;gt; a
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;这个&lt;a href=&quot;https://kirraobj.github.io/alexis-king-parse-don-t-validate/(https://hackage.haskell.org/package/hedgehog-1.4/docs/Hedgehog-Internal-Prelude.html#v:head)%E8%BF%94&quot;&gt;函数&lt;/a&gt;会返回列表中的第一个元素。能实现吗？它看起来并不复杂，但如果我们尝试去实现它，编译器将不会让我们这么做：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: [a] -&amp;gt; a
+head (x:_) = x
+&lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;text&quot;&gt;warning: [-Wincomplete-patterns]
+    Pattern match(es) are non-exhaustive
+    In an equation for ‘head’: Patterns not matched: []
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;错误信息很有帮助地指出了我们的函数是部分函数（Partial Function），也就是说它并不适用于所有可能的输入。具体来说，这里没有定义当输入为 &lt;code&gt;[]&lt;/code&gt; 的情况，即空列表。所以这里的报错是有道理的，因为列表为空我们就不可能返回列表的第一个元素 —— 没有元素可以返回！因此这个函数在定义上不是完全函数（Total Function）。&lt;/p&gt;
+&lt;h2 id=&quot;jiang-bu-fen-han-shu-zhong-gou-cheng-wan-quan-han-shu&quot;&gt;将部分函数重构成完全函数&lt;/h2&gt;
+&lt;p&gt;对于只具有动态类型语言背景的人来说，这可能看起来有些复杂。如果我们有一个列表，我们可能确实想要获取它的第一个元素。「获取列表的第一个元素」的操作在 Haskell 是可以实现的，它只是需要一些额外的仪式。有两种不同的方法可以修正 &lt;code&gt;head&lt;/code&gt; 函数，我们将从最简单的方法开始。&lt;/p&gt;
+&lt;h2 id=&quot;diao-zheng-qi-wang-zhi&quot;&gt;调整期望值&lt;/h2&gt;
+&lt;p&gt;如前所属，&lt;code&gt;head&lt;/code&gt; 是部分函数。因为如果列表为空时没有元素可以返回：我们做出了一个我们根本无法实现的承诺。幸运的是，有一个简单的解决方案可以解决这个困境：我们可以弱化我们的承诺。由于我们不能保证调用者能够从列表中得到一个元素，我们将尽可能返回一个元素，但我们保留完全不返回任何东西的权利。在 Haskell 中，我们用 &lt;code&gt;Maybe&lt;/code&gt; 类型来表达这种可能性：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: [a] -&amp;gt; Maybe a
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;这给了我们实现 &lt;code&gt;head&lt;/code&gt; 所需的自由 —— 当我们发现无法返回 &lt;code&gt;a&lt;/code&gt; 类型的值时，允许我们返回 &lt;code&gt;Nothing&lt;/code&gt;。&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: [a] -&amp;gt; Maybe a
+head (x:_) = Just x
+head []    = Nothing
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;问题解决了，对么？目前来说确实，但这个解决方案有一个隐形成本。&lt;/p&gt;
+&lt;p&gt;当我们实现 &lt;code&gt;head&lt;/code&gt; 时，返回 &lt;code&gt;Maybe&lt;/code&gt; 无疑是最方便的。然而，当我们实际使用它时，它变得明显不那么方便了！由于 &lt;code&gt;head&lt;/code&gt; 有可能返回 &lt;code&gt;Nothing&lt;/code&gt;，调用者必须处理这种可能性，有时这种推锅可能会令人非常难过。为了理解为什么，考虑下面的代码：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;getConfigurationDirectories :: IO [FilePath]
+getConfigurationDirectories = do
+  configDirsString &amp;lt;- getEnv &amp;quot;CONFIG_DIRS&amp;quot;
+  let configDirsList = split &amp;#39;,&amp;#39; configDirsString
+  when (null configDirsList) $
+    throwIO $ userError &amp;quot;CONFIG_DIRS cannot be empty&amp;quot;
+  pure configDirsList
+
+main :: IO ()
+main = do
+  configDirs &amp;lt;- getConfigurationDirectories
+  case head configDirs of
+    Just cacheDir -&amp;gt; initializeCache cacheDir
+    Nothing -&amp;gt; error &amp;quot;should never happen; already checked configDirs is non-empty&amp;quot;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;当 &lt;code&gt;getConfigurationDirectories&lt;/code&gt; 从环境中检索文件路径列表时，它会主动检查列表是否非空。然而，当我们在 &lt;code&gt;main&lt;/code&gt; 函数中使用 &lt;code&gt;head&lt;/code&gt; 来获取列表的第一个元素时，返回的 &lt;code&gt;Maybe FilePath&lt;/code&gt; 结果仍然要求我们处理一个我们知道永远不会发生的 &lt;code&gt;Nothing&lt;/code&gt; ，这产生了几个方面的问题：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;这写起来很蛋疼，我们已经检查过列表是非空的，为什么还要在代码中增加一个冗余检查呢？&lt;/li&gt;
+&lt;li&gt;它有潜在的性能成本。虽然在这个特殊的例子中，这种检查的成本微不足道，但我们可以想象在一个更复杂的场景中，这些冗余检查可能会累积，比如在一个紧密的循环中。&lt;/li&gt;
+&lt;li&gt;最糟糕的是，这段代码有一个潜在的错误！如果 &lt;code&gt;getConfigurationDirectories&lt;/code&gt; 被修改为不再检查列表是否为空，无论是有意还是无意的，程序员可能忘了要同步更新 &lt;code&gt;main&lt;/code&gt; 函数，瞬间「不可能」的错误不仅可能发生，而且很可能发生。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;这种冗余检查的需求实际上迫使我们在类型系统中留下了一个漏洞。如果我们能编译期证明 &lt;code&gt;Nothing&lt;/code&gt; 的情况是不可能发生的，那么一旦 &lt;code&gt;getConfigurationDirectories&lt;/code&gt; 的修改导致其不再检查列表是否为空，这样的变更将会使得之前的证明失效，并触发一个编译时错误。然而，根据目前的编写方式，我们不得不依赖测试套件（Test Suite）或手动检查来发现这个错误。&lt;/p&gt;
+&lt;h2 id=&quot;qian-zhan-xing-she-ji&quot;&gt;前瞻性设计&lt;/h2&gt;
+&lt;p&gt;在前面的部分中，我们尝试修改 &lt;code&gt;head&lt;/code&gt; 函数的实现，但仍有不足之处。我们希望这个函数能更加智能：如果我们已经验证过列表非空，&lt;code&gt;head&lt;/code&gt; 应该能直接返回列表的第一个元素，而不需要我们处理我们已知不可能发生的情况。那么，我们该如何做呢？&lt;/p&gt;
+&lt;p&gt;让我们再次回顾一下 &lt;code&gt;head&lt;/code&gt; 函数的原始（部分函数版本）类型签名：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: [a] -&amp;gt; a
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;上面已经说明，我们可以通过弱化返回类型中的承诺，将偏类型签名重构成全类型签名。然而，既然我们不想这么做，那么就只剩下一个可以改变的东西了：传入的参数类型（在本例中是 &lt;code&gt;[a]&lt;/code&gt; ）。与其削弱返回类型，我们可以加强参数类型，从一开始就消除在空列表上调用 &lt;code&gt;head&lt;/code&gt; 的可能性。&lt;/p&gt;
+&lt;p&gt;为此，我们需要一个代表非空列表的类型。幸运的是 &lt;code&gt;Data.List.NonEmpty&lt;/code&gt; 中已有的 &lt;code&gt;NonEmpty&lt;/code&gt; 类型正好符合这一需求。它的定义如下：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;data NonEmpty a = a :| [a]
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;注意，&lt;code&gt;NonEmpty a&lt;/code&gt; 实际上只是一个元组（Tuple），包含一个元素 &lt;code&gt;a&lt;/code&gt; 和一个可能为空的列表 &lt;code&gt;[a]&lt;/code&gt;。这种设计巧妙地模拟了一个非空列表，通过将列表的第一个元素与列表的尾部分开存储：即使后面的 &lt;code&gt;[a]&lt;/code&gt; 里面是空的，前面的元素 &lt;code&gt;a&lt;/code&gt; 必须始终存在。这使得 &lt;code&gt;head&lt;/code&gt; 的实现变得非常简单。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;在标准库里 &lt;code&gt;Data.List.NonEmpty&lt;/code&gt; 已经提供了一个相同类型签名的 &lt;code&gt;head&lt;/code&gt; 函数，但为了便于说明，我们将自己重新实现它。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head :: NonEmpty a -&amp;gt; a
+head (x:|_) = x
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;与之前不同的是没有报错，GHC 对于我们的实现没有意见 —— 证明我们的实现是完全函数，我们可以沿用新的实现更新之前的例子：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;getConfigurationDirectories :: IO (NonEmpty FilePath)
+getConfigurationDirectories = do
+  configDirsString &amp;lt;- getEnv &amp;quot;CONFIG_DIRS&amp;quot;
+  let configDirsList = split &amp;#39;,&amp;#39; configDirsString
+  case nonEmpty configDirsList of
+    Just nonEmptyConfigDirsList -&amp;gt; pure nonEmptyConfigDirsList
+    Nothing -&amp;gt; throwIO $ userError &amp;quot;CONFIG_DIRS cannot be empty&amp;quot;
+
+main :: IO ()
+main = do
+  configDirs &amp;lt;- getConfigurationDirectories
+  initializeCache (head configDirs)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;注意 &lt;code&gt;main&lt;/code&gt; 中的冗余检查已完全消失，取而代之的是，我们在 &lt;code&gt;getConfigurationDirectories&lt;/code&gt; 中只进行一次检查。它使用 &lt;code&gt;Data.List.NonEmpty&lt;/code&gt; 中的 &lt;code&gt;nonEmpty&lt;/code&gt; 函数从 &lt;code&gt;[a]&lt;/code&gt; 构造出一个 &lt;code&gt;NonEmpty a&lt;/code&gt; ，其类型如下：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;nonEmpty :: [a] -&amp;gt; Maybe (NonEmpty a)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;这里的 &lt;code&gt;Maybe&lt;/code&gt; 仍然存在，但这次我们在程序的很早阶段就处理了 &lt;code&gt;Nothing&lt;/code&gt;：即在我们原本进行输入验证的地方。一旦通过了这个检查，我们现在拥有一个 &lt;code&gt;NonEmpty FilePath&lt;/code&gt; 类型的值，它在类型系统中保留了列表确实非空的信息。换句话说，你可以将 &lt;code&gt;NonEmpty a&lt;/code&gt; 类型的值视为 &lt;code&gt;[a]&lt;/code&gt; 类型的值，附加了一个这个列表绝不可能为空的「证明」。&lt;/p&gt;
+&lt;p&gt;通过加强参数类型而不是削弱返回类型，我们完全消除了上一节中的所有问题：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;代码没有冗余检查，因此不会有任何额外的性能开销。&lt;/li&gt;
+&lt;li&gt;重要的，如果 &lt;code&gt;getConfigurationDirectories&lt;/code&gt; 函数改变不再检查列表是否非空，其返回类型也必须改变。因此 &lt;code&gt;main&lt;/code&gt; 函数将无法通过类型检查，这在我们实际运行程序之前就提醒了我们这个问题！&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;更妙的是，通过将 &lt;code&gt;head&lt;/code&gt; 函数与 &lt;code&gt;nonEmpty&lt;/code&gt; 函数组合使用，我们可以轻松地复原先前提到的 &lt;code&gt;head&lt;/code&gt; 函数的完全函数版本。（它们具有相同的类型签名）&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;head&amp;#39; :: [a] -&amp;gt; Maybe a
+head&amp;#39; = fmap head . nonEmpty
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;注意这里没办法逆向，即不能从旧版的 &lt;code&gt;head&lt;/code&gt; 函数衍生出新版的 &lt;code&gt;head&lt;/code&gt; 函数。总的来说，第二种方法在各个方面都表现更加优越。&lt;/p&gt;
+&lt;h2 id=&quot;jie-xi-de-li-liang&quot;&gt;解析的力量&lt;/h2&gt;
+&lt;p&gt;您可能想知道上述例子与本博客文章标题有什么关系。毕竟，我们只是探讨了两种验证列表非空的不同方法 —— 并没有看到任何解析。这种解释并没有错，但我想提出另一种观点：在我看来验证（Vaildate）与解析（Parse）之间的区别几乎完全在于信息如何被保存。考虑下面两个函数：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;validateNonEmpty :: [a] -&amp;gt; IO ()
+validateNonEmpty (_:_) = pure ()
+validateNonEmpty [] = throwIO $ userError &amp;quot;list cannot be empty&amp;quot;
+
+parseNonEmpty :: [a] -&amp;gt; IO (NonEmpty a)
+parseNonEmpty (x:xs) = pure (x:|xs)
+parseNonEmpty [] = throwIO $ userError &amp;quot;list cannot be empty&amp;quot;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;这两个函数几乎相同：它们检查提供的列表是否为空，如果为空，则中断程序并显示错误消息。然而，它们之间有一个重要的区别：&lt;code&gt;validateNonEmpty&lt;/code&gt; 始终返回 &lt;code&gt;()&lt;/code&gt;，一个不携带任何信息的类型。而 &lt;code&gt;parseNonEmpty&lt;/code&gt; 返回 &lt;code&gt;NonEmpty a&lt;/code&gt;，这是基于输入类型 &lt;code&gt;[a]&lt;/code&gt; 的一种改进，它在类型系统中保留了列表非空的信息。这两个函数检查的是同一件事，但 &lt;code&gt;parseNonEmpty&lt;/code&gt; 允许调用者查看解析结果，而 &lt;code&gt;validateNonEmpty&lt;/code&gt; 则把它丢了。&lt;/p&gt;
+&lt;p&gt;思考一下：什么是解析器（Parser）？实际上，解析器仅是一种函数，它处理结构较松散的输入，并输出结构更丰富的结果。由于其本质，解析器是一个部分函数 —— 即其定义域中的某些值在值域中无对应值，因此所有解析器必须具备处理失败的能力。虽然解析器常常处理的是文本数据，但这并非必然要求，例如 &lt;code&gt;parseNonEmpty&lt;/code&gt; 就是一个极好的例证：它将普通列表解析成非空列表，一旦发现列表为空，则通过抛出错误信息终止程序，从而表明失败。&lt;/p&gt;
+&lt;p&gt;在这种灵活的定义下，解析器是一个非常强大的工具：它们允许在程序与外部世界的边界上提前进行输入检查，一旦完成这些检查，就不再需要再次检查！Haskellers 很清楚这种力量，他们经常在不同地方使用解析器：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://hackage.haskell.org/package/aeson&quot;&gt;aeson&lt;/a&gt; 库提供了一个 Parser 类型，可用于将 JSON 数据解析为领域类型（Domain Types）。&lt;/li&gt;
+&lt;li&gt;同样，&lt;a rel=&quot;external&quot; href=&quot;https://hackage.haskell.org/package/optparse-applicative&quot;&gt;optparse-applicative&lt;/a&gt; 也提供了一套用于解析命令行参数的语法分析组合子（Parser Combinator）。&lt;/li&gt;
+&lt;li&gt;数据库的库（如 &lt;a rel=&quot;external&quot; href=&quot;https://hackage.haskell.org/package/persistent&quot;&gt;persistent&lt;/a&gt; 和 &lt;a rel=&quot;external&quot; href=&quot;https://hackage.haskell.org/package/postgresql-simple&quot;&gt;postgresql-simple&lt;/a&gt;）配备了一种机制，用于解析存储在外部数据存储中的值。&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://hackage.haskell.org/package/servant&quot;&gt;servant&lt;/a&gt; 生态系统围绕从路径组件、查询参数、HTTP 头部等解析 Haskell 数据类型构建而成。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;这些库的共同点是，它们位于您 Haskell 应用程序与外部世界之间的界限上。外部世界不是用积类型（Product Types）以及和类型（Sum Types）进行数据交换，而是用字节流进行数据传输，因此不得不进行一些解析。在对数据进行操作之前先进行解析，可以在很大程度上避免许多类型的错误，其中一些错误甚至可能涉及安全漏洞。&lt;/p&gt;
+&lt;p&gt;这种预先解析所有内容的方法有一个缺点，那就是有时候需要在实际使用这些值很久之前就对它们进行解析。在动态类型语言中，保持解析与处理逻辑同步可能有些困难，除非有广泛的测试覆盖，而这些测试往往维护起来非常繁琐。然而，在静态类型系统中，这个问题变得非常简单，正如上面的 &lt;code&gt;NonEmpty&lt;/code&gt; 示例所示：如果解析和处理逻辑不同步，程序甚至无法通过编译。&lt;/p&gt;
+&lt;h2 id=&quot;yan-zheng-de-feng-xian&quot;&gt;验证的风险&lt;/h2&gt;
+&lt;p&gt;希望您至此已对解析优于验证的观点有所认同，但您可能还有些疑虑。如果类型系统最终还是会强制您进行必要的检查，验证真的有那么糟糕吗？也许抛出错误会不太好，但多做一些重复检查感觉也没什么大不了？&lt;/p&gt;
+&lt;p&gt;遗憾的是，事情并不那么简单。临时性的验证会导致一种&lt;a rel=&quot;external&quot; href=&quot;https://langsec.org/&quot;&gt;编程语言理论安全领域&lt;/a&gt;所称的「Shotgun Parsing」现象。在 2016 年的论文《&lt;a rel=&quot;external&quot; href=&quot;http://langsec.org/papers/langsec-cwes-secdev2016.pdf&quot;&gt;The Seven Turrets of Babel: A Taxonomy of LangSec Errors and How to Expunge Them&lt;/a&gt;》中，作者提供了以下定义：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Shotgun Parsing 是一种编程负面模式，其特点是将解析和输入验证代码与业务处理代码混杂在一起，对输入进行大量的检查，希望借此捕捉到所有「坏情况」，而这种做法缺乏系统的理论支持。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;他们接着解释了这种技术固有的问题：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Shotgun Parsing 必然剥夺程序拒绝无效输入而非处理它的能力。在输入流中较晚发现的错误将导致一部分无效输入已被处理，其后果是程序状态难以准确预测。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;说人话即是：一个没有从最开始就解析其所有输入的程序，有可能在处理一部分有效输入时，发现另一部分输入无效，突然需要回滚它已经执行的任何修改以维持一致性。有时这是可能的，比如在 RDBMS 中回滚事务 —— 但通常来说不是很行。&lt;/p&gt;
+&lt;p&gt;Shotgun Parsing 与验证之间的关系可能并不立即显而易见 —— 毕竟，如果您一开始就完成了所有验证，您就减轻了 Shotgun Parsing 的风险。问题在于，基于验证的方法使得极其困难或不可能确定是否事前真的进行了全部验证，或者某些所谓的「不可能」情况可能实际发生。整个程序必须假设在任何地方抛出异常不仅是可能的，而且是经常必要的。&lt;/p&gt;
+&lt;p&gt;解析通过将程序划分为两个阶段 —— 解析和执行来避免前述问题。在此模式中，无效输入引起的失败只会在第一阶段出现。与此相比，执行阶段出现问题的可能性较小，相对来说可以更细致地处理。&lt;/p&gt;
+&lt;h1 id=&quot;zai-shi-jian-zhong-ying-yong&quot;&gt;在实践中应用&lt;/h1&gt;
+&lt;p&gt;迄今为止，这篇博文有点像是一场推销演讲。「亲爱的读者，你应该进行解析！」如果我做得不错的话，至少有部分读者会被说服。然而，即使你理解了「是什么」和「为什么」，你可能对「怎么做」还不是特别有信心。&lt;/p&gt;
+&lt;p&gt;我的建议是：关注数据类型。&lt;/p&gt;
+&lt;p&gt;假设你正在编写一个函数，这个函数接受一个代表键值对的元组列表，突然间你意识到如果列表中有重复的键应该怎么办。一个解决方案是编写一个函数，断言（Assert）列表中没有任何重复项：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;checkNoDuplicateKeys :: (MonadError AppError m, Eq k) =&amp;gt; [(k, v)] -&amp;gt; m ()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;然而，这种检查是脆弱的：它非常容易被忘记。由于它的返回值未被使用，这个检查可以随时被省略，而依赖它的代码仍然会通过类型检查。一个更好的解决方案是选择一种在构造时就不允许重复键的数据结构，如 &lt;code&gt;Map&lt;/code&gt;。调整你的函数类型签名，使其接受一个 &lt;code&gt;Map&lt;/code&gt; 而不是一个元组列表，并照常实现它。&lt;/p&gt;
+&lt;p&gt;一旦你做了这些，你的新函数的调用位置很可能会因为类型检查失败，因为它仍然被传递了一个元组列表。如果调用者是通过其中一个参数获得这个值的，或者是从其他某个函数的结果中接收到这个值，你可以继续将类型从列表更新为 &lt;code&gt;Map&lt;/code&gt;，一直向上追溯调用链。最终，你要么会到达值被创建的位置，要么会找到一个实际上应该允许重复的地方。在那时，你可以插入一个调用到修改版的 &lt;code&gt;checkNoDuplicateKeys&lt;/code&gt;：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;haskell&quot;&gt;checkNoDuplicateKeys :: (MonadError AppError m, Eq k) =&amp;gt; [(k, v)] -&amp;gt; m (Map k v)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;现在这个检查不能被省略，因为它的结果对程序的继续进行实际上是必需的。&lt;/p&gt;
+&lt;p&gt;这个假设的情景强调了两个简单的想法：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;使用一种数据结构来确保无法表示非法状态。尽可能使用最精确的数据结构来建模你的数据。如果你当前使用的实现难以排除某种可能性，考虑使用可以更容易表达你关心的属性的其他实现。不要害怕重构。&lt;/li&gt;
+&lt;li&gt;在设计和编程过程中，应该尽可能地将数据的校验和验证的责任放在系统或代码结构向调用链的上层推，但也不能过分。尽快让你的数据转变为你需要的最精确的表现形式。理想情况下，这个过程应该在你的系统的边界处进行，在任何对数据的操作之前就完成。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;有时，在解析用户输入之前进行某种授权是必要的，以避免拒绝服务攻击，但这是可以的：授权应该只涉及较小的范围，并且不应对系统的状态造成任何重大修改。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;如果某个特定的逻辑分支最终需要更精确的数据表现形式，一旦选择了该分支，就尽早将数据解析为更精确的表现形式。明智地使用和类型，让你的数据类型能够反映并适应控制流。&lt;/p&gt;
+&lt;p&gt;换言之，应当根据你期望的数据表现形式编写函数，而不仅仅是依赖于已有的数据形式。因此，设计过程转化为一种缩小差异的努力，通常是从两端同时着手，直至在某个中点汇合。在设计过程中，不要害怕迭代调整部分设计，因为在重构过程中，你可能会学到新的东西。&lt;/p&gt;
+&lt;p&gt;下面是一些额外的建议，排列顺序不分前后：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;让你的数据类型（Datatypes）控制你的代码，不要让你的代码控制你的数据类型。避免因为当前正在编写的函数需要而随意在 Record 中添加 Bool 的诱惑。不要害怕重构代码以使用正确的数据表示 —— 类型系统将确保你涵盖了所有需要更改的地方，并且这样做很可能会在之后为你避免头痛的问题。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;对返回 &lt;code&gt;m ()&lt;/code&gt; 的函数持怀疑态度。有时这些确实是必需的，因为它们可能执行一个没有有意义结果的命令式效果（Imperative Effect），但如果该效果的主要目的是抛出异常，那么可能有更好的方法。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;不要害怕进行多次数据解析。避免 Shotgun Parsing 只是意味着在数据完全解析之前不应该处理输入数据，并不意味着你不能使用部分输入数据来决定如何解析其他输入数据。许多有用的解析器都是上下文敏感的。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;避免数据的非规范化表述（Denormalized Representations），尤其是在数据可变的情况下。在多处重复相同的数据会轻易地造成一种非法状态：数据不同步。应当努力追求单一的真实数据源。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;保持数据的非规范化表示在抽象界限之内。如果非规范化是绝对必要的，那么应使用封装技术，确保一个小而可信的模块独立负责维护这些表示的同步性。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;始终发挥你的判断力。通常无需仅为了解决一个「不可能」出现的错误而重构整个应用程序 —— 只需要像对待有害物质一样小心处理这些情况，采取适当的防护措施。如果其他所有方法都不奏效，至少应添加注释来记录这些不变量，方便之后可能需要修改代码的人员查阅。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&quot;hui-gu-fan-si-he-yan-shen-yue-du&quot;&gt;回顾、反思和延伸阅读&lt;/h1&gt;
+&lt;p&gt;这就是全部了。希望这篇博客文章能证明，要充分利用 Haskell 类型系统并不需要拥有 PhD 学位，甚至也不需要使用 GHC 最新最好最炫酷的语言扩展 —— 尽管它们有时确实有帮助。有时候，充分利用 Haskell 的最大障碍仅仅是了解有哪些可用的选项，不幸的是，Haskell 社区过小的一个缺点是缺乏记录，导致它们只成为了属于小团体的设计模式和技术资源。&lt;/p&gt;
+&lt;p&gt;这篇博客中的所有想法都不是新的。事实上，核心理念 —— 「编写完全函数」在概念上相当简单。尽管如此，我发现要传达我编写 Haskell 代码的方式的具体可行的细节非常有挑战性。很容易花很多时间讨论抽象概念 —— 其中许多非常有价值！而没有传达关于其过程的任何有用信息。我希望这是朝着这个方向迈出的一小步。&lt;/p&gt;
+&lt;p&gt;遗憾的是，关于这个主题，我不知道太多延伸阅读资源，但我确实知道一个：我推荐 Matt Parson 的《&lt;a rel=&quot;external&quot; href=&quot;https://www.parsonsmatt.org/2017/10/11/type_safety_back_and_forth.html&quot;&gt;Type Safety Back and Forth&lt;/a&gt;》。如果你想从另一个通俗易懂的角度了解这些观点，我强烈推荐阅读它。如果你想深入研究，我还可以推荐 Matt Noonan 于 2018 年发表的论文《&lt;a rel=&quot;external&quot; href=&quot;https://kataskeue.com/gdp.pdf&quot;&gt;Ghosts of Departed Proofs&lt;/a&gt;》，其中概述了一些在类型系统中捕获比我这里描述的更复杂不变式的技术。&lt;/p&gt;
+&lt;p&gt;作为结束语，我想说，在这篇博客中描述的那种重构并不总是容易的。我给出的例子很简单，但现实例子通常远非如此简单。即使对于那些在类型驱动设计中有经验的人来说，要在类型系统中捕获某些不变量也可能是真正困难的，所以如果你不能像你希望的那样解决问题，不要认为这是你个人的失败！将这篇博客文章中的原则视为应该追求的理想，而不是必须满足的严格要求。重要的是尝试。&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="zh-cn">
+        <title>[译] 为什么我们需要 LSP?</title>
+        <published>2024-04-04T00:00:00+00:00</published>
+        <updated>2024-04-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://kirraobj.github.io/matklad-why-lsp/"/>
+        <id>https://kirraobj.github.io/matklad-why-lsp/</id>
+        
+        <content type="html" xml:base="https://kirraobj.github.io/matklad-why-lsp/">&lt;blockquote&gt;
+&lt;p&gt;原文由 Matklad &lt;a rel=&quot;external&quot; href=&quot;https://matklad.github.io/2022/04/25/why-lsp.html&quot;&gt;发表&lt;/a&gt;，Apache 2.0 与 MIT 双许可。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;LSP (&lt;a rel=&quot;external&quot; href=&quot;https://microsoft.github.io/language-server-protocol/&quot;&gt;language server protocol&lt;/a&gt;) 如今非常流行。但为什么呢？对此有一个比较受很多人认可的解释。你可能之前见过这张图：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://kirraobj.github.io/matklad-why-lsp/LSP-MxN.png&quot; alt=&quot;LSP&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;我觉得用这张图来说明 LSP 为什么会如此流行是错误的，在这篇文章中，我会解释为什么并发表我的版本。&lt;/p&gt;
+&lt;h2 id=&quot;yuan-shuo-ming&quot;&gt;原说明&lt;/h2&gt;
+&lt;p&gt;上图搭配的解释是这样的：&lt;/p&gt;
+&lt;p&gt;这里存在 &lt;code&gt;M&lt;/code&gt; 个代码编辑器 （Source-code editor）和 &lt;code&gt;N&lt;/code&gt; 个语言。如果你想在某个特定的编辑器中支持某种特定的语言，你需要为此编写一个独立的插件。这样的话，你就需要 &lt;code&gt;M * N&lt;/code&gt; 个插件，左图生动地展示了这一点。LSP 所做的，就是通过建立一个通用的桥梁，将工作量削减到 &lt;code&gt;M + N&lt;/code&gt;，如右图所示。&lt;/p&gt;
+&lt;h2 id=&quot;wei-shen-me-shi-cuo-wu-de&quot;&gt;为什么是错误的？&lt;/h2&gt;
+&lt;p&gt;问题在于，最佳的解释方式应通过图示来展现。简而言之，上图并没有按正确比例画出。有一个更好的例子来说明，如图所示 rust-analyzer 与 VSCode 是如何协同工作的：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://kirraobj.github.io/matklad-why-lsp/ra-code.png&quot; alt=&quot;ra-code&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;左边的大球是 rust-analyzer —— &lt;a rel=&quot;external&quot; href=&quot;https://en.m.wiktionary.org/wiki/language_server&quot;&gt;语言服务器&lt;/a&gt;（language server）。右边大小相近的球是 VSCode —— 一个代码编辑器。而中间的小球是将它们粘合在一起的代码，包含 LSP 实现。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;译者注：这里的语言服务器与 LSP 有所区别，简单理解语言服务器是一种专门设计来提供编程语言特定功能的独立程序。提供了像引用查询，代码补全，代码跳转等功能。与其相对的客户端即是编辑器，而 LSP 是由微软提出的一种通用协议，用于不同的编辑器与语言服务器之间的相互通信。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;这些代码相对于语言服务器或编辑器背后的庞大代码库来说，既绝对小也相对小。&lt;/p&gt;
+&lt;p&gt;如果这个令很多人信服的解释成立，那么在 LSP 出现之前，我们就已经处在这样一个世界中：某些编辑器对特定的编程语言提供了卓越的 IDE 支持 —— 例如，IntelliJ 对 Java 的支持非常好，Emacs 在 C++ 上表现出色，Vim 则对 C# 有很好的支持。然而，我对那个时期的记忆却大相径庭。实际上，如果你想要获得合格的 IDE 支持，你基本只能选择 JetBrains 系支持的语言（IntelliJ 或 ReSharper），因为在那个时候，只有极少数编辑器能提供真正意义上的语义 IDE 支持。&lt;/p&gt;
+&lt;h2 id=&quot;ling-yi-chong-jie-shi&quot;&gt;另一种解释&lt;/h2&gt;
+&lt;p&gt;我认为过去 IDE 支持不足的原因与 &lt;code&gt;M * N&lt;/code&gt; 太大无关，而是因为 &lt;code&gt;N&lt;/code&gt; 为零，&lt;code&gt;M&lt;/code&gt; 略大于零。&lt;/p&gt;
+&lt;p&gt;从我相对熟悉的 &lt;code&gt;N&lt;/code&gt; —— 语言服务器的数量来看，在 LSP 出现之前，实际上并没有太多的语言服务器（或类似的东西）存在。主要原因在于构建一个语言服务器太难了。&lt;/p&gt;
+&lt;p&gt;语言服务器的本质复杂性相当高。众所周知，编译器的构建是复杂的，而语言服务器不仅仅是一个编译器。&lt;/p&gt;
+&lt;p&gt;首先：语言服务器必须和传统编译器一样，彻底理解编程语言，能够区分编写正确和编写错误的程序。然而，对于错误的程序，传统编译器只需抛出错误信息，而语言服务器则必须尽可能地分析任何错误的程序。与传统编译器相比，在处理不完整或错误的程序方面，语言服务器面临的首个复杂挑战是它必须持续运行并尝试理解这些代码。&lt;/p&gt;
+&lt;p&gt;其次：虽然可以把传统编译器看作成一个将源代码文本转换成机器代码的纯函数，但语言服务器需要处理一个用户不断进行修改的代码库。这实际上为编译器引入了时间维度，状态随时间的变化是编程中最为棘手的挑战之一。&lt;/p&gt;
+&lt;p&gt;然后：传统编译器旨在最大化吞吐量，而语言服务器的目标则是尽可能减少延迟（同时不完全牺牲吞吐量）。延迟要求并不意味着需要更加努力地优化。相反，这意味着通常需要从根本上改变架构，才能拥有可接受的延迟。&lt;/p&gt;
+&lt;p&gt;这就引出了关于语言服务器的一系列意外的复杂性问题。如何编写传统编译器是众所周知的，已成为常识。虽然并不是每个人都读过龙书（我自己就没完全读懂 Parsing 章节），但人们都知道该书包含了所有答案。因此，大多数现有的编译器看起来都像是典型的编译器。当编译器作者开始考虑 IDE 支持时，第一个想法往往是 「啊，IDE 在某种程度上就像是一个编译器，我们已经有了一个编译器，所以问题解决了，对吧？」。这种想法是大错特错的 —— 内部来看，IDE 与编译器有很大的不同，但直到近几年，这还并非人所共知。&lt;/p&gt;
+&lt;p&gt;语言服务器是「&lt;a rel=&quot;external&quot; href=&quot;https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/&quot;&gt;永不重写&lt;/a&gt;」规则的反例。大多数备受好评的语言服务器都是该语言编译器的重写或重新实现。&lt;/p&gt;
+&lt;p&gt;IntelliJ 和 Eclipse 选择编写自己的编译器而不是在 IDE 内部复用 javac。为了提供足够的 C# IDE 支持，微软将其用 C++ 编写的批处理编译器重写为一个交互式的自托管编译器（项目 Roslyn）。Dart 尽管是一种从零开始的相对现代的语言，最终也有了三种实现（AOT 编译器、IDE 编译器 dart-analyzer、设备端的 JIT 编译器）。Rust 尝试了两种不同的方法：一种是对其编译器 rustc 进行逐步改进（RLS），另一种是完全从头开始构建一个新的实现，即 rust-analyzer，很明显后者更胜一筹。&lt;/p&gt;
+&lt;p&gt;我知道的两个例外是 C++ 和 OCaml。有趣的是，这两种语言都需要预先声明和头文件，我认为这并不是巧合。有关详细信息，参见 &lt;a rel=&quot;external&quot; href=&quot;https://rust-analyzer.github.io/blog/2020/07/20/three-architectures-for-responsive-ide.html&quot;&gt;Three Architectures for a Responsive IDE&lt;/a&gt; 一文。&lt;/p&gt;
+&lt;p&gt;总之，在语言服务器方面，事情处于一种不良的均衡状态。实现语言服务器是完全可能的，但这需要一种反传统的方法，而成为一名开拓性的反传统者是困难的。&lt;/p&gt;
+&lt;p&gt;在编辑器方面，我不太清楚情况如何。但是，我想要表达的是没有目前任何编辑器能够充分担任 IDE 的角色。&lt;/p&gt;
+&lt;p&gt;IDE 的体验包含了一系列语义化功能支持。当然，最显著的例子是代码补全。如果有人想为 VSCode 实现定制的代码补全功能，他们需要实现 &lt;code&gt;CompletionItemProvider&lt;/code&gt; 接口：&lt;/p&gt;
+&lt;pre&gt;&lt;code data-lang=&quot;typescript&quot;&gt;interface CompletionItemProvider {
+    provideCompletionItems(
+        document: TextDocument,
+        position: Position,
+    ): CompletionItem[]
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;这表明，在 VSCode 中，（代码）自动补全（以及其他许多 IDE 相关的功能）被视为编辑器的一等公民，拥有统一的用户界面和开发者 API。&lt;/p&gt;
+&lt;p&gt;相比之下，Emacs 和 Vim 就很不一样了。它们并没有将自动补全直接作为编辑器功能的 API 接口。相反，这些编辑器提供了底层的光标和屏幕操作接口，开发者依托这些接口，各自开发出了竞争性的自动补全功能！&lt;/p&gt;
+&lt;p&gt;这只是冰山一角！参数信息（parameter info）、内嵌提示（inlay hints）、导航路径（breadcrumbs）、扩展选择（extend selection）、辅助工具（assists）、符号搜索（symbol search）、引用查找（symbol search）呢？这甚至还没有概括全。&lt;/p&gt;
+&lt;p&gt;简洁地总结上述内容，提供良好 IDE 支持的问题不是 &lt;code&gt;N * M&lt;/code&gt; 的问题，而是双边市场失衡的问题。&lt;/p&gt;
+&lt;p&gt;语言供应商不愿意开发语言服务器，原因在于这既费力又缺乏市场需求（= 没有来自其它语言的竞争压力），而且，即使某人真的开发出了语言服务器，也会发现很多编辑器根本没有准备好承载这样一个高级功能的语言服务器。&lt;/p&gt;
+&lt;p&gt;在编辑器方面，因为缺少提供这些 API 的服务方，所以增加对 IDE 所需高级 API 的支持并没有太大的动力。&lt;/p&gt;
+&lt;h2 id=&quot;wei-shen-me-lsp-hen-hao&quot;&gt;为什么 LSP 很好&lt;/h2&gt;
+&lt;p&gt;我认为 LSP 非常好！我不认为它是一个巨大的技术创新（将语言无关的编辑器和语言服务器分离是显而易见的）。我认为它的技术实现相当糟糕（或者说「一般」），但它使我们的世界发生了变化，从一个将缺少语言配套 IDE 视为常态的时代，转变为一个没有自动补全和跳转定义功能的语言看起来就不太专业的时代。&lt;/p&gt;
+&lt;p&gt;值得注意的是，双边市场失衡问题是由微软解决的，他们既是语言（C# 和 TypeScript）的供应商，也是编辑器（VSCode 和 Visual Studio）的供应商，而且在 IDE 领域通常都输给了竞争对手（JetBrains）。尽管我可能会对 LSP 的某些技术细节发牢骚，但我绝对佩服他们在这一领域的战略视野。他们：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;利用 Web 技术上构建了一个代码编辑器。&lt;/li&gt;
+&lt;li&gt;确定了网页内编辑是 JetBrains 挣扎的一个大领域（想让 Jetbrains 系 IDE 在 JavaScript 里运行几乎不可能）。&lt;/li&gt;
+&lt;li&gt;构建了一种语言（！！！！）以使提供网页编辑的 IDE 支持变为可能。&lt;/li&gt;
+&lt;li&gt;构建了一个架构极具前瞻性的IDE平台（敬请期待我后续详细解释 vscode.d.ts 文件为何是一个技术精湛的范例）。&lt;/li&gt;
+&lt;li&gt;推出 LSP 的目的是为了免费地提升其平台在其他领域的价值，间接地将整个世界带向一个更加优秀的 IDE 环境。&lt;/li&gt;
+&lt;li&gt;随着 CodeSpaces 的推出，如果我们真的转向不在本地机器上编辑、构建和运行代码的「远程优先开发」，那么它有望成为这一模式下的领头玩家。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;不过，公平地说，我仍然希望最终的赢家会是 JetBrains，他们认为 Kotlin 是任何平台的通用语言的想法 :-) 虽然微软充分利用了当今占主导地位的更糟糕的技术（TypeScript 和 Electron），JetBrains 试图从底层修正问题（Kotlin 与 Compose UI Framework）。&lt;/p&gt;
+&lt;h2 id=&quot;m-n-shuo-ming-de-geng-duo-fan-bo&quot;&gt;M * N 说明的更多反驳&lt;/h2&gt;
+&lt;p&gt;现在，我要深入强调一下，这真的不是 &lt;code&gt;M * N&lt;/code&gt; 的问题。 :)&lt;/p&gt;
+&lt;p&gt;第一：&lt;code&gt;M * N&lt;/code&gt; 的论点忽视了一个事实，那就是这是一个极其容易并行处理的问题。并不需要每个语言的设计者都去为所有编辑器编写插件，也不需要每个编辑器都去特别支持所有语言。相反，一种语言应当实现一个服务器，使用某种协议通信；编辑器需要实现与语言无关的 API，以提供自动补全等功能；如果该语言和编辑器都不是非常小众，那么对这两者都感兴趣的人就会编写一些连接二者的胶水代码。以 rust-analyzer 的 VSCode 插件为例，它的代码量大概是 3200 行，NeoVim 插件是 2300 行，Emacs 插件是 1200 行。这三个插件都是由不同的人独立开发的。这正是去中心化的开源开发最精彩的地方！如果插件要支持自定义协议而不是 LSP（前提是编辑器支持高级 IDE API），我预计也许需要增加大约 2000 行代码，这仍然完全在业余爱好者的可接受范围之内。&lt;/p&gt;
+&lt;p&gt;第二：对于 &lt;code&gt;M * N&lt;/code&gt; 优化而言，你可能期待协议实现能够由某种机器可读形式自动生成。然而，在最新的发布之前，LSP 规范的权威来源仅仅是一个非正式的 Markdown 文件。每种语言和客户端都必须自行找出从中提取协议的方法，许多人（包括 rust-analyzer）实际上是通过手动同步变更来进行的，这导致了相当多的重复工作。&lt;/p&gt;
+&lt;p&gt;第三：如果 &lt;code&gt;M * N&lt;/code&gt; 真的导致了问题，那么理应只有一个 LSP 实现被所有编辑器采用。但实际情况却是，在 Emacs 中存在两种互相竞争的实现：lsp-mode 和 eglot。更令人惊讶的是，截至目前，rust-analyzer 的使用手册中甚至包括了如何将其与六种（没错，是六种）不同的 vim LSP 客户端进行集成的指南。这再次证明了开源社区的特点：总体工作量几乎不是问题，真正关键的是完成工作所需的协调努力。&lt;/p&gt;
+&lt;p&gt;第四：连微软自身也未尝试从 &lt;code&gt;M + N&lt;/code&gt; 的情况中获益。 VSCode 并没有采用一种通用的 LSP 实现方式；相反，它要求每种语言都有其专属的插件，这些插件各自独立实现了 LSP。&lt;/p&gt;
+&lt;h2 id=&quot;wo-de-hu-xu&quot;&gt;我的呼吁&lt;/h2&gt;
+&lt;h3 id=&quot;suo-you-ren&quot;&gt;所有人&lt;/h3&gt;
+&lt;p&gt;向上游请求获得更好的 IDE 支持。虽然基础 IDE 支持已经普及，但我们还有很多可以提升的空间。在理想状态下，我们应该能够利用简单的 API，深入了解编辑器光标处的每一个表达式的语义细节，就像我们今天能够轻松查看编辑器缓冲区的内容一样。&lt;/p&gt;
+&lt;h3 id=&quot;bian-ji-qi-kai-fa-zhe&quot;&gt;编辑器开发者&lt;/h3&gt;
+&lt;p&gt;请关注 VSCode 的架构设计。虽然 Electron 带来的用户体验有待商榷，但其内部架构却蕴含着深刻的见解。编辑器 API 应该围绕着与表现形式无关的高级特性来设计。基本的 IDE 功能应当成为易于扩展的一级功能，而不是每个插件作者都需要重新发明的轮子。尤其是辅助功能、代码操作和高亮提示应该被当作核心的用户体验元素。这代表了 IDE 界的一个重大的用户体验创新，虽然这个想法已经不新鲜，但让它成为所有编辑器界面的标准配置是非常必要的。&lt;/p&gt;
+&lt;p&gt;但不要把 LSP 作为一级概念。尽管这可能听起来有些出乎意料，但 VSCode 实际上并不直接处理 LSP。它仅提供了一系列接口，而不关心这些接口是如何实现的。比如在实际运行中，VSCode 中的 Rust 和 C++ 扩展并不会共用一套 LSP 实现，而是各自在内存中保留了独立的 LSP 库副本！&lt;/p&gt;
+&lt;p&gt;我们还应该充分利用开源社区的力量，避免将所有 LSP 实现集中管理。应鼓励不同的开发团队独立地优化编辑器对于 Go、Rust 等语言的支持。VSCode 已经展示了一种可能的路径，通过其市场和一个去中心化、独立插件的体系。然而，理论上，如果各种编程语言都有各自的独立维护者团队，那么采用单一共享的代码仓库或源代码树的工作模式也是可行的。&lt;/p&gt;
+&lt;h3 id=&quot;yu-yan-fu-wu-qi-kai-fa-zhe&quot;&gt;语言服务器开发者&lt;/h3&gt;
+&lt;p&gt;你们的成就令人赞叹！各种语言的 IDE 支持正以前所未有的速度提高，虽然这只是一个长期旅程的开端。有一点需要特别强调，那就是 LSP 是访问语言语义信息的一种方式，但它并不是唯一的方式。随着时间的推移，可能会出现更加优秀的替代技术。即使在当前，LSP 的限制也已经成为了一些实用功能实现的障碍。因此，我们应该将 LSP 看作是一种数据传输格式，而不是语言处理的内核模型，并且我们迫切需要更多关于如何开发语言服务器的深入讨论 —— 目前这方面的资源还远远不够。&lt;/p&gt;
+&lt;p&gt;以上。&lt;/p&gt;
+&lt;p&gt;作者附言：如果您恰好从使用 rust-analyzer 中获益，请考虑赞助 &lt;a rel=&quot;external&quot; href=&quot;https://opencollective.com/rust-analyzer&quot;&gt;Ferrous Systems Open Source Collective&lt;/a&gt; 以支持 rust-analyzer 的开发！&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="zh-cn">
+        <title>重启</title>
+        <published>0000-04-02T00:00:00+00:00</published>
+        <updated>0000-04-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://kirraobj.github.io/refresh/"/>
+        <id>https://kirraobj.github.io/refresh/</id>
+        
+        <content type="html" xml:base="https://kirraobj.github.io/refresh/">&lt;p&gt;更换了 &lt;code&gt;Zola&lt;/code&gt; 的主题，把以前的文章全部删了。本来想换成 &lt;code&gt;Typst&lt;/code&gt;，但是感觉对于科学写作的需求不是太强。加上有一点性能上的小问题。&lt;/p&gt;
+&lt;p&gt;希望自己能坚持下去。&lt;/p&gt;
+</content>
+        
+    </entry>
+</feed>
