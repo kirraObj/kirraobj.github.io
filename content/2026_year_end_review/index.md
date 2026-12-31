@@ -54,8 +54,8 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 玩家既可以通过持续建立伤害优势，逐渐消耗对手的治疗资源，也可以通过短时间内的连续攻击，使对手来不及完成治疗，在背包中仍然拥有大量剩余药水的情况下直接死亡。后者在社区中通常被称为 Quick Drop。
 
 <figure>
-<video src="fig_quick_drop.mp4" poster="fig_quick_drop.jpg" width="720" height="440" autoplay loop muted playsinline preload="metadata" aria-label="Figure 03. A mid-pot Quick Drop — caught turning to heal with 13 pots left unused."></video>
-<figcaption>Figure 03. A mid-pot Quick Drop — caught turning to heal with 13 pots left unused.</figcaption>
+<video src="fig_quick_drop.mp4" poster="fig_quick_drop.jpg" width="720" height="404" autoplay loop muted playsinline preload="metadata" aria-label="Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched."></video>
+<figcaption>Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched.</figcaption>
 </figure>
 
 有意思的是，即使不同服务器提供的是同一种 NoDebuff，它们所产生的实际竞技体验也可能存在相当明显的差异。
@@ -303,7 +303,7 @@ Distribution、品牌认知、既有用户规模、生态整合、定价策略�
 <figcaption>Figure 06. Some questionable attempts at cooking (with misoryan and ice cream).</figcaption>
 </figure>
 
-也依然喜欢看动画、听音乐，和朋友讨论一些没有任何实际意义的东西。偶尔会因为禅院真希实在太帅了而产生一些强烈的感慨，也会因为看到一个很喜欢的 PV，开始构思一些可能永远不会被实现的创作方案。
+也依然喜欢看动画、听音乐，和朋友讨论一些没有任何实际意义的东西。偶尔会因为禅院真希实在太帅了而产生一些强烈的感慨，也会盯着一个很喜欢的 PV 翻来覆去看好几遍。
 
 虽然很享受工作与兴趣高度重合的状态，但也希望未来能一直保留一些完全不需要服务于长期目标的兴趣 —— 只是听歌、看动画、和朋友吃饭，没学到新东西，也没创造什么价值，只是很开心。
 
