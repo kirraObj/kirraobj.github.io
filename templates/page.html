@@ -152,17 +152,45 @@
         if (headings[0]) setActive(headings[0].id);
     })();
 
-    // Single-viewport in-memory Blob MP4 player:
-    // - Fetches one MP4 at a time into a local Blob URL (eliminates CDN buffering stutter & loop seek stalls)
-    // - Plays only while visible and pauses offscreen (prevents multi-decoder contention)
-    // - Clean play/pause pill fallback if Low Power Mode blocks autoplay
+    // Single-viewport native MP4 player (Safari / iOS / Chrome / Firefox safe):
+    // - Uses native <source type="video/mp4"> (NO blob: URLs -> full WebKit/AVFoundation Byte-Range support)
+    // - Lazy-attaches source only near viewport so 5 videos never compete for bandwidth
+    // - Plays only the video currently in view and pauses offscreen (single active GPU decoder)
+    // - Shows subtle copper play/pause pill on hover, pause, or Low Power Mode autoplay block
     (function () {
         var frames = Array.prototype.slice.call(document.querySelectorAll('.media-frame'));
         if (!frames.length) return;
 
-        var activeFetch = false;
-        var queue = [];
         var state = new WeakMap();
+
+        function attachSource(st) {
+            if (st.attached) return;
+            st.attached = true;
+            st.frame.classList.add('is-loading');
+            var v = st.video;
+            v.preload = 'auto';
+            var srcEl = document.createElement('source');
+            srcEl.src = st.src;
+            srcEl.type = 'video/mp4';
+            v.appendChild(srcEl);
+            v.load();
+        }
+
+        function tryPlay(st) {
+            if (!st.attached || st.userPaused) return;
+            var v = st.video;
+            v.defaultMuted = true;
+            v.muted = true;
+            v.playsInline = true;
+            v.loop = true;
+            var p = v.play();
+            if (p && typeof p.catch === 'function') {
+                p.catch(function () {
+                    st.frame.classList.remove('is-playing', 'is-loading');
+                    st.frame.classList.add('needs-play');
+                });
+            }
+        }
 
         frames.forEach(function (frame) {
             var v = frame.querySelector('video[data-src]');
@@ -176,27 +204,34 @@
                 frame: frame,
                 video: v,
                 src: v.getAttribute('data-src'),
-                loaded: false,
-                loading: false,
+                attached: false,
                 visible: false,
                 userPaused: false
             };
             state.set(frame, st);
 
+            v.addEventListener('canplay', function () {
+                frame.classList.remove('is-loading');
+                if (st.visible && !st.userPaused && v.paused) tryPlay(st);
+            });
             v.addEventListener('playing', function () {
                 frame.classList.remove('is-paused', 'needs-play', 'is-loading');
                 frame.classList.add('is-playing');
             });
+            v.addEventListener('waiting', function () {
+                if (st.visible && !st.userPaused) frame.classList.add('is-loading');
+            });
             v.addEventListener('pause', function () {
                 frame.classList.remove('is-playing');
-                if (st.loaded && st.userPaused) frame.classList.add('is-paused');
+                if (st.userPaused) frame.classList.add('is-paused');
             });
 
             function togglePlay(e) {
                 if (e) e.stopPropagation();
-                if (!st.loaded) {
+                if (!st.attached) {
                     st.userPaused = false;
-                    enqueue(st, true);
+                    attachSource(st);
+                    tryPlay(st);
                     return;
                 }
                 if (v.paused) {
@@ -213,89 +248,15 @@
             if (btn) btn.addEventListener('click', togglePlay);
         });
 
-        function tryPlay(st) {
-            if (!st.loaded || st.userPaused) return;
-            var v = st.video;
-            v.muted = true;
-            v.playsInline = true;
-            var p = v.play();
-            if (p && typeof p.catch === 'function') {
-                p.catch(function () {
-                    st.frame.classList.remove('is-playing');
-                    st.frame.classList.add('needs-play');
-                });
-            }
-        }
-
-        function enqueue(st, priority) {
-            if (st.loaded || st.loading) return;
-            var idx = queue.indexOf(st);
-            if (idx !== -1) {
-                if (priority) {
-                    queue.splice(idx, 1);
-                    queue.unshift(st);
-                }
-                return;
-            }
-            if (priority) queue.unshift(st);
-            else queue.push(st);
-            pumpQueue();
-        }
-
-        function pumpQueue() {
-            if (activeFetch || !queue.length) return;
-            // Prefer whichever queued item is currently visible on screen
-            var pick = 0;
-            for (var i = 0; i < queue.length; i++) {
-                if (queue[i].visible) { pick = i; break; }
-            }
-            var st = queue.splice(pick, 1)[0];
-            if (st.loaded || st.loading) { pumpQueue(); return; }
-
-            activeFetch = true;
-            st.loading = true;
-            st.frame.classList.add('is-loading');
-
-            fetch(st.src)
-                .then(function (res) {
-                    if (!res.ok) throw new Error('HTTP ' + res.status);
-                    return res.arrayBuffer();
-                })
-                .then(function (buf) {
-                    var blob = new Blob([buf], { type: 'video/mp4' });
-                    var url = URL.createObjectURL(blob);
-                    st.video.addEventListener('loadeddata', function () {
-                        if (st.visible && !st.userPaused) tryPlay(st);
-                    }, { once: true });
-                    st.video.src = url;
-                    st.video.load();
-                    st.loaded = true;
-                    st.loading = false;
-                    st.frame.classList.remove('is-loading');
-                    if (st.visible && !st.userPaused) tryPlay(st);
-                })
-                .catch(function () {
-                    // Fallback to direct URL if fetch fails (e.g. file://)
-                    st.video.src = st.src;
-                    st.loaded = true;
-                    st.loading = false;
-                    st.frame.classList.remove('is-loading');
-                    if (st.visible && !st.userPaused) tryPlay(st);
-                })
-                .finally(function () {
-                    activeFetch = false;
-                    pumpQueue();
-                });
-        }
-
         if ('IntersectionObserver' in window) {
             var preloadObs = new IntersectionObserver(function (entries) {
                 entries.forEach(function (entry) {
                     if (!entry.isIntersecting) return;
                     var st = state.get(entry.target);
-                    if (st) enqueue(st, false);
+                    if (st) attachSource(st);
+                    preloadObs.unobserve(entry.target);
                 });
-            }, { rootMargin: '600px 0px' });
+            }, { rootMargin: '350px 0px' });
 
             var playObs = new IntersectionObserver(function (entries) {
                 entries.forEach(function (entry) {
@@ -303,9 +264,9 @@
                     if (!st) return;
                     st.visible = entry.isIntersecting;
                     if (entry.isIntersecting) {
-                        if (!st.loaded) enqueue(st, true);
-                        else if (!st.userPaused) tryPlay(st);
-                    } else if (st.loaded && !st.video.paused) {
+                        if (!st.attached) attachSource(st);
+                        if (!st.userPaused) tryPlay(st);
+                    } else if (st.attached && !st.video.paused) {
                         st.video.pause();
                     }
                 });
@@ -318,15 +279,14 @@
         } else {
             frames.forEach(function (frame) {
                 var st = state.get(frame);
-                if (st) { st.visible = true; enqueue(st, false); }
+                if (st) { st.visible = true; attachSource(st); tryPlay(st); }
             });
         }
 
-        // Unlock autoplay on first user gesture if Low Power Mode blocked initial play
         document.addEventListener('touchstart', function () {
             frames.forEach(function (frame) {
                 var st = state.get(frame);
-                if (st && st.visible && st.loaded && !st.userPaused && st.video.paused) {
+                if (st && st.visible && st.attached && !st.userPaused && st.video.paused) {
                     tryPlay(st);
                 }
             });

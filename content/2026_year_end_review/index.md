@@ -39,7 +39,7 @@ Minecraft 是一个非常特殊的创作媒介。它让一个年龄很小、没�
 
 <figure>
 <div class="media-frame">
-<video data-src="fig01_practice_lobby.mp4" poster="fig01_practice_lobby.jpg" width="720" height="440" loop muted playsinline preload="none" aria-label="Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay."></video>
+<video data-src="fig01_practice_lobby.mp4?v=30fps" poster="fig01_practice_lobby.jpg?v=30fps" width="720" height="440" loop muted playsinline preload="none" aria-label="Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay."></video>
 <button class="media-toggle" type="button" aria-label="播放或暂停"></button>
 </div>
 <figcaption>Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay.</figcaption>
@@ -51,7 +51,7 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 
 <figure>
 <div class="media-frame">
-<video data-src="fig02_nodebuff_loop.mp4" poster="fig02_nodebuff_loop.jpg" width="720" height="440" loop muted playsinline preload="none" aria-label="Figure 02. A typical NoDebuff inventory and combat loop."></video>
+<video data-src="fig02_nodebuff_loop.mp4?v=30fps" poster="fig02_nodebuff_loop.jpg?v=30fps" width="720" height="440" loop muted playsinline preload="none" aria-label="Figure 02. A typical NoDebuff inventory and combat loop."></video>
 <button class="media-toggle" type="button" aria-label="播放或暂停"></button>
 </div>
 <figcaption>Figure 02. A typical NoDebuff inventory and combat loop.</figcaption>
@@ -61,7 +61,7 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 
 <figure>
 <div class="media-frame">
-<video data-src="fig_quick_drop.mp4" poster="fig_quick_drop.jpg" width="720" height="404" loop muted playsinline preload="none" aria-label="Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched."></video>
+<video data-src="fig_quick_drop.mp4?v=30fps" poster="fig_quick_drop.jpg?v=30fps" width="720" height="404" loop muted playsinline preload="none" aria-label="Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched."></video>
 <button class="media-toggle" type="button" aria-label="播放或暂停"></button>
 </div>
 <figcaption>Figure 03. A mid-pot Quick Drop — splashed too late, dropped while the winner still has 27 pots untouched.</figcaption>
@@ -88,7 +88,7 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 
 <figure>
 <div class="media-frame">
-<video data-src="fig03_s2p2_vs_s3p2.mp4" poster="fig03_s2p2_vs_s3p2.jpg" width="800" height="394" loop muted playsinline preload="none" aria-label="Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance."></video>
+<video data-src="fig03_s2p2_vs_s3p2.mp4?v=30fps" poster="fig03_s2p2_vs_s3p2.jpg?v=30fps" width="800" height="394" loop muted playsinline preload="none" aria-label="Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance."></video>
 <button class="media-toggle" type="button" aria-label="播放或暂停"></button>
 </div>
 <figcaption>Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance.</figcaption>
@@ -100,7 +100,7 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 
 <figure>
 <div class="media-frame">
-<video data-src="fig04_server_identities.mp4" poster="fig04_server_identities.jpg" width="720" height="448" loop muted playsinline preload="none" aria-label="Figure 05. Visual identity across different Practice servers."></video>
+<video data-src="fig04_server_identities.mp4?v=30fps" poster="fig04_server_identities.jpg?v=30fps" width="720" height="448" loop muted playsinline preload="none" aria-label="Figure 05. Visual identity across different Practice servers."></video>
 <button class="media-toggle" type="button" aria-label="播放或暂停"></button>
 </div>
 <figcaption>Figure 05. Visual identity across different Practice servers.</figcaption>
