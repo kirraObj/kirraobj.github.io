@@ -406,11 +406,15 @@
         figure {
             margin: 2.1em 0;
 
-            img {
+            img,
+            video {
+                display: block;
                 width: 100%;
+                height: auto;
                 margin: 0 auto;
                 border-radius: 8px;
                 border: 1px solid var(--rule-strong);
+                background-color: var(--bg-elevated);
             }
 
             .figure-grid {

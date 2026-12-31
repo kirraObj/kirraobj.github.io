@@ -38,7 +38,7 @@ Minecraft 是一个非常特殊的创作媒介。它让一个年龄很小、没�
 不同的游戏模式通常被称为 Kit。一个 Kit 除了定义玩家的初始装备，也可以拥有独立的游戏规则与胜利条件。例如 Sumo 要求玩家将对手击退至竞技场之外，BuildUHC 允许玩家在战斗中使用方块、弓箭、水和岩浆等资源，而 NoDebuff 则是那个时期非常具有代表性的一种近身竞技模式。
 
 <figure>
-<img src="fig01_practice_lobby.gif" alt="Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay." width="720" height="440" loading="lazy">
+<video src="fig01_practice_lobby.mp4" poster="fig01_practice_lobby.jpg" width="720" height="440" autoplay loop muted playsinline preload="metadata" aria-label="Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay."></video>
 <figcaption>Figure 01. Minecraft Practice PvP — Lobby, matchmaking and gameplay.</figcaption>
 </figure>
 
@@ -46,11 +46,16 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 
 由于治疗药水的存在，NoDebuff 的战斗通常并不是一个单纯追求瞬时击杀的过程，而是在交战、承受伤害、脱离交战、治疗和重新交战之间不断循环。治疗药水本身是一种有限资源，而且作为具有飞行轨迹和范围效果的投掷物，其实际治疗效果也会受到玩家移动方向、投掷角度以及使用时机的影响。因此，除了瞄准、点击、走位以及对击退机制的掌握之外，生命值管理（Health Management）、治疗资源管理（Potion Management）和战斗节奏（Combat Tempo）也是这个模式的重要组成部分。
 
+<figure>
+<video src="fig02_nodebuff_loop.mp4" poster="fig02_nodebuff_loop.jpg" width="720" height="440" autoplay loop muted playsinline preload="metadata" aria-label="Figure 02. A typical NoDebuff inventory and combat loop."></video>
+<figcaption>Figure 02. A typical NoDebuff inventory and combat loop.</figcaption>
+</figure>
+
 玩家既可以通过持续建立伤害优势，逐渐消耗对手的治疗资源，也可以通过短时间内的连续攻击，使对手来不及完成治疗，在背包中仍然拥有大量剩余药水的情况下直接死亡。后者在社区中通常被称为 Quick Drop。
 
 <figure>
-<img src="fig02_nodebuff_loop.gif" alt="Figure 02. A typical NoDebuff inventory and combat loop." width="720" height="440" loading="lazy">
-<figcaption>Figure 02. A typical NoDebuff inventory and combat loop.</figcaption>
+<video src="fig_quick_drop.mp4" poster="fig_quick_drop.jpg" width="720" height="440" autoplay loop muted playsinline preload="metadata" aria-label="Figure 03. A mid-pot Quick Drop — caught turning to heal with 13 pots left unused."></video>
+<figcaption>Figure 03. A mid-pot Quick Drop — caught turning to heal with 13 pots left unused.</figcaption>
 </figure>
 
 有意思的是，即使不同服务器提供的是同一种 NoDebuff，它们所产生的实际竞技体验也可能存在相当明显的差异。
@@ -73,8 +78,8 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 至少从我个人的游玩体验来看，S3P2 对双方玩家的操作稳定性、生命值管理和临场判断都有着更高的要求，Quick Drop 也更加容易发生。这并不意味着 S3P2 就是一种更加优秀的设计，而是两种不同的参数配置形成了不同的竞技体验，并逐渐塑造出了不同的玩家操作习惯。
 
 <figure>
-<img src="fig03_s2p2_vs_s3p2.gif" alt="Figure 03. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance." width="800" height="393" loading="lazy">
-<figcaption>Figure 03. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance.</figcaption>
+<video src="fig03_s2p2_vs_s3p2.mp4" poster="fig03_s2p2_vs_s3p2.jpg" width="800" height="394" autoplay loop muted playsinline preload="metadata" aria-label="Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance."></video>
+<figcaption>Figure 04. S2P2 vs. S3P2 — Combat pacing, potion timing and error tolerance.</figcaption>
 </figure>
 
 类似的差异还存在于 Knockback（击退机制）和药水投掷物机制之中。即使是几组不同的击退参数，也可能让同一套战斗机制产生完全不同的操作反馈。这些东西在实现层面未必有多么复杂，但如何选择这些参数，以及如何让不同系统之间的反馈形成一致的体验，本身就是一种设计能力。
@@ -82,8 +87,8 @@ NoDebuff 的基本规则非常简单。双方玩家拥有完全相同的初始�
 除此之外，那个时期的 Minecraft PVP 服务器在视觉表达和社区文化上也拥有非常明显的差异。不同服务器的竞技场往往有各自鲜明的风格偏好，再加上长期活跃于其中的玩家群体、内容创作者，以及围绕它们形成的视频剪辑风格和音乐审美，最终共同构成了一种非常独特的 Product Identity。
 
 <figure>
-<img src="fig04_server_identities.gif" alt="Figure 04. Visual identity across different Practice servers." width="720" height="448" loading="lazy">
-<figcaption>Figure 04. Visual identity across different Practice servers.</figcaption>
+<video src="fig04_server_identities.mp4" poster="fig04_server_identities.jpg" width="720" height="448" autoplay loop muted playsinline preload="metadata" aria-label="Figure 05. Visual identity across different Practice servers."></video>
+<figcaption>Figure 05. Visual identity across different Practice servers.</figcaption>
 </figure>
 
 有些服务器即使将游戏画面中的 Scoreboard 完全遮掉，一个长期活跃于这个社区的玩家依然能够通过竞技场的视觉风格、击退反馈，甚至视频创作者的剪辑风格，辨认出这是哪个服务器。
@@ -292,10 +297,10 @@ Distribution、品牌认知、既有用户规模、生态整合、定价策略�
 
 <figure>
 <div class="figure-grid">
-<img src="fig05_cooking_1.jpg" alt="Figure 05. Some questionable attempts at cooking with misoryan and ice cream (1)." width="1200" height="899" loading="lazy">
-<img src="fig05_cooking_2.jpg" alt="Figure 05. Some questionable attempts at cooking with misoryan and ice cream (2)." width="1200" height="823" loading="lazy">
+<img src="fig05_cooking_1.jpg" alt="Figure 06. Some questionable attempts at cooking with misoryan and ice cream (1)." width="1200" height="899" loading="lazy">
+<img src="fig05_cooking_2.jpg" alt="Figure 06. Some questionable attempts at cooking with misoryan and ice cream (2)." width="1200" height="823" loading="lazy">
 </div>
-<figcaption>Figure 05. Some questionable attempts at cooking (with misoryan and ice cream).</figcaption>
+<figcaption>Figure 06. Some questionable attempts at cooking (with misoryan and ice cream).</figcaption>
 </figure>
 
 也依然喜欢看动画、听音乐，和朋友讨论一些没有任何实际意义的东西。偶尔会因为禅院真希实在太帅了而产生一些强烈的感慨，也会因为看到一个很喜欢的 PV，开始构思一些可能永远不会被实现的创作方案。
